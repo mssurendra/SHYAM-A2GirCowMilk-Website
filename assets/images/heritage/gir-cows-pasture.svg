@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F2" />
+      <stop offset="60%" stop-color="#FBF6EB" />
+      <stop offset="100%" stop-color="#E1EEDD" />
+    </linearGradient>
+    <linearGradient id="grassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#81C784" />
+      <stop offset="60%" stop-color="#4CAF50" />
+      <stop offset="100%" stop-color="#1E3A2F" />
+    </linearGradient>
+    <linearGradient id="cowCoat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D76F38" />
+      <stop offset="50%" stop-color="#A0522D" />
+      <stop offset="100%" stop-color="#5D280B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Landscape Canvas -->
+  <rect width="500" height="350" fill="url(#skyGrad)" rx="16" />
+
+  <!-- Morning Sun -->
+  <circle cx="400" cy="80" r="45" fill="#FFECB3" opacity="0.7" />
+  <circle cx="400" cy="80" r="30" fill="#FFE082" />
+
+  <!-- Rolling Pastures & Trees -->
+  <path d="M0 240 Q120 210 260 230 T500 210 L500 350 L0 350 Z" fill="#81C784" opacity="0.6" />
+  <path d="M0 260 Q180 230 350 260 T500 245 L500 350 L0 350 Z" fill="url(#grassGrad)" />
+
+  <!-- Indigenous Desi Gir Cow Profile -->
+  <g transform="translate(110, 100)">
+    <!-- Distinctive Hump -->
+    <path d="M125 70 C125 35, 165 30, 175 68 Z" fill="url(#cowCoat)" />
+    
+    <!-- Cow Back & Body -->
+    <path d="M100 80 
+             C120 70, 130 50, 160 55 
+             C185 60, 205 75, 235 78 
+             C255 80, 265 95, 260 140 
+             C250 160, 230 170, 200 170 
+             C140 170, 110 160, 95 130 
+             C85 110, 90 90, 100 80 Z" 
+          fill="url(#cowCoat)" />
+
+    <!-- Head with Distinct Convex Forehead & Curved Horns -->
+    <path d="M85 85 C65 75, 45 95, 48 115 C52 130, 75 140, 90 120 Z" fill="url(#cowCoat)" />
+    <path d="M72 80 C60 70, 50 82, 55 95 Z" fill="#D76F38" />
+    <path d="M56 78 C42 62, 38 72, 42 88" stroke="#37474F" stroke-width="4.5" stroke-linecap="round" fill="none" />
+    <path d="M68 76 C60 58, 54 65, 56 80" stroke="#37474F" stroke-width="4" stroke-linecap="round" fill="none" />
+    <!-- Pendulous Ears -->
+    <path d="M48 98 C35 115, 38 135, 45 130 C50 125, 52 110, 48 98 Z" fill="#8C411E" />
+
+    <!-- Dewlap -->
+    <path d="M70 125 C65 145, 80 165, 95 160 C90 140, 85 130, 70 125 Z" fill="#8C411E" />
+    <path d="M85 145 C80 160, 90 170, 105 165" stroke="#682E12" stroke-width="2" fill="none" />
+
+    <!-- Legs -->
+    <path d="M98 150 L95 210 L106 210 L112 155" fill="url(#cowCoat)" />
+    <path d="M120 155 L118 208 L128 208 L134 155" fill="#7A3816" />
+    <path d="M225 140 L230 210 L240 210 L248 140" fill="url(#cowCoat)" />
+    <path d="M205 145 L208 208 L218 208 L222 145" fill="#7A3816" />
+
+    <!-- Tail -->
+    <path d="M258 95 C270 120, 265 150, 270 175" stroke="#5D280B" stroke-width="3.5" fill="none" />
+    <ellipse cx="270" cy="180" rx="6" ry="12" fill="#263238" />
+  </g>
+
+  <!-- Grass Blades -->
+  <path d="M40 330 L50 290 L60 330 M70 335 L82 300 L95 335 M380 330 L395 295 L410 330 M420 335 L430 305 L445 335" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round" />
+</svg>

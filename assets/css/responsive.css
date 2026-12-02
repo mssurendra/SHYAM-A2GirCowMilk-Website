@@ -1,0 +1,202 @@
+/* ==========================================================================
+   SHYAM A2GirMilk - Responsive Media Queries & Accessibility Adaptations
+   ========================================================================== */
+
+/* --- Tablet & Medium Screens (max-width: 1024px) --- */
+@media screen and (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .hero-visual {
+    max-width: 580px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .matka-story-card {
+    grid-template-columns: 1fr;
+  }
+
+  .matka-story-image {
+    min-height: 280px;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-top-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* --- Small Tablets & Mobile Devices (max-width: 768px) --- */
+@media screen and (max-width: 768px) {
+  .nav-desktop,
+  .header-actions .btn-whatsapp {
+    display: none;
+  }
+
+  .mobile-nav-toggle {
+    display: block;
+  }
+
+  .header-inner {
+    height: 76px;
+  }
+
+  .brand-logo svg,
+  .brand-logo img {
+    height: 52px;
+    width: 52px;
+  }
+
+  .brand-logo {
+    font-size: 1.15rem;
+    gap: 0.55rem;
+  }
+
+  .brand-logo .brand-name {
+    font-size: 0.98rem;
+  }
+
+  .brand-logo .brand-tagline {
+    font-size: 0.54rem;
+    letter-spacing: 0.12em;
+  }
+
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .comp-header {
+    display: none;
+  }
+
+  .comp-header.highlight {
+    display: block;
+  }
+
+  .comp-cell {
+    padding: 0.75rem 1rem;
+  }
+
+  .comp-cell.feature-name {
+    background-color: var(--color-cream-dark);
+    font-weight: 700;
+  }
+
+  .hero-floating-pill {
+    left: 10px;
+    bottom: 10px;
+    padding: 0.6rem 0.9rem;
+  }
+
+  .floating-whatsapp-widget {
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .whatsapp-float-btn {
+    width: 52px;
+    height: 52px;
+  }
+
+  .whatsapp-popup-menu {
+    right: 0;
+    width: calc(100vw - 40px);
+    max-width: 320px;
+  }
+
+  .footer-top-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .product-specs {
+    font-size: 0.8rem;
+  }
+}
+
+/* --- Extra Small Mobile Devices (max-width: 480px) --- */
+@media screen and (max-width: 480px) {
+  .announcement-bar {
+    font-size: 0.75rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .order-modal-dialog {
+    padding: 1.5rem;
+  }
+}
+
+/* --- Accessibility: Reduced Motion Support --- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero-floating-pill {
+    animation: none;
+  }
+}
+
+/* --- Print Stylesheet --- */
+@media print {
+  .site-header,
+  .announcement-bar,
+  .floating-whatsapp-widget,
+  .order-modal,
+  .lightbox-modal,
+  .site-footer {
+    display: none !important;
+  }
+
+  body {
+    background: #FFF;
+    color: #000;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+}

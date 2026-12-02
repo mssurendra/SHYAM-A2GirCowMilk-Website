@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A2 Gir Cow Sale - Banashankari & ISRO Layout Bengaluru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ====================================================
+       A2 GIR COW SALE PAMPHLET — A4 Portrait (210mm x 297mm)
+       Location: Banashankari & ISRO Layout, Bengaluru
+       Contacts: 7892002267 / 9886857845
+       ==================================================== */
+
+    :root {
+      --forest:        #163327;
+      --forest-dark:   #0E221A;
+      --forest-light:  #244F3D;
+      --forest-tint:   #EDF5F1;
+      --gold:          #C59A45;
+      --gold-light:    #E9C575;
+      --gold-dark:     #9A752B;
+      --gold-tint:     #FBF6EB;
+      --terra:         #9E4B25;
+      --terra-dark:    #753315;
+      --terra-light:   #C06437;
+      --cream:         #FAF7F2;
+      --cream-dark:    #F2ECE1;
+      --white:         #FFFFFF;
+      --charcoal:      #222B27;
+      --muted:         #576660;
+      --border:        #E2D8CC;
+      --wa-green:      #25D366;
+      --wa-dark:       #1EAE53;
+      --font-h:        'Cinzel', Georgia, serif;
+      --font-sub:      'Marcellus', Georgia, serif;
+      --font-body:     'Plus Jakarta Sans', sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: #4A5568;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1.5rem 1rem 3rem;
+      gap: 1.25rem;
+      color: var(--charcoal);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* --- Screen-Only Action Toolbar --- */
+    .screen-toolbar {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 0.75rem 1.5rem;
+      border-radius: 50px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 0.6rem 1.4rem;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      border: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-print-main {
+      background: var(--forest);
+      color: var(--cream);
+    }
+    .btn-print-main:hover {
+      background: var(--forest-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-wa-main {
+      background: var(--wa-green);
+      color: #fff;
+    }
+    .btn-wa-main:hover {
+      background: var(--wa-dark);
+      transform: translateY(-1px);
+    }
+
+    .screen-note {
+      font-size: 0.8rem;
+      color: #E2E8F0;
+      text-align: center;
+    }
+
+    /* ====================================================
+       PAMPHLET PAGE CONTAINER
+       A4 Dimensions: 210mm wide x 297mm high
+       ==================================================== */
+    .pamphlet-page {
+      width: 210mm;
+      min-height: 297mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: var(--cream);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 16px 50px rgba(0,0,0,0.35);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* --- TOP HEADER BANNER --- */
+    .p-header {
+      background: linear-gradient(135deg, var(--forest-dark) 0%, var(--forest) 70%, #1c4233 100%);
+      padding: 5.5mm 9mm 4.5mm;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 2.5px solid var(--gold);
+    }
+
+    .p-header::before {
+      content: '';
+      position: absolute;
+      top: -15mm;
+      right: -15mm;
+      width: 50mm;
+      height: 50mm;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(197,154,69,0.22) 0%, rgba(197,154,69,0) 70%);
+      pointer-events: none;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+    }
+
+    .brand-identity {
+      display: flex;
+      align-items: center;
+      gap: 3.5mm;
+    }
+
+    .brand-logo-badge {
+      width: 14mm;
+      height: 14mm;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.08);
+      border: 1.5px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5mm;
+    }
+
+    .brand-text-col h1 {
+      font-family: var(--font-h);
+      font-size: 15.5pt;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 0.06em;
+      line-height: 1.1;
+    }
+
+    .brand-text-col h1 span {
+      color: var(--gold-light);
+    }
+
+    .brand-text-col p {
+      font-family: var(--font-sub);
+      font-size: 6.8pt;
+      color: rgba(250,247,242,0.85);
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-top: 0.8mm;
+    }
+
+    .location-pill-box {
+      text-align: right;
+    }
+
+    .location-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5mm;
+      background: rgba(197,154,69,0.22);
+      border: 1px solid var(--gold);
+      border-radius: 50px;
+      padding: 1.2mm 3.5mm;
+      color: var(--gold-light);
+      font-family: var(--font-h);
+      font-size: 7.2pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .location-city {
+      font-size: 6.5pt;
+      color: rgba(255,255,255,0.85);
+      margin-top: 1mm;
+      font-weight: 600;
+    }
+
+    /* --- HERO SHOWCASE BAND --- */
+    .p-hero {
+      padding: 4mm 9mm 3mm;
+      background: var(--cream);
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 4mm;
+      align-items: center;
+    }
+
+    .hero-info-box {
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .sale-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5mm;
+      background: var(--terra);
+      color: var(--white);
+      font-family: var(--font-h);
+      font-size: 7pt;
+      font-weight: 700;
+      padding: 1mm 3.2mm;
+      border-radius: 3px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      width: fit-content;
+    }
+
+    .hero-headline {
+      font-family: var(--font-h);
+      font-size: 17pt;
+      font-weight: 900;
+      color: var(--forest-dark);
+      line-height: 1.12;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-headline span {
+      color: var(--terra);
+    }
+
+    .hero-subhead {
+      font-family: var(--font-sub);
+      font-size: 8.5pt;
+      font-weight: 600;
+      color: var(--gold-dark);
+      line-height: 1.3;
+    }
+
+    .hero-desc {
+      font-size: 7.2pt;
+      color: var(--charcoal);
+      line-height: 1.45;
+    }
+
+    /* Quick Specs Highlight Chips */
+    .hero-specs-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.8mm;
+      margin-top: 1mm;
+    }
+
+    .spec-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 2.5px solid var(--forest);
+      padding: 1.4mm 2.2mm;
+      border-radius: 3px;
+    }
+
+    .spec-item strong {
+      display: block;
+      font-size: 6.8pt;
+      color: var(--forest);
+      font-weight: 700;
+    }
+
+    .spec-item span {
+      font-size: 6.2pt;
+      color: var(--muted);
+      line-height: 1.2;
+      display: block;
+    }
+
+    /* Hero Images Showcase */
+    .hero-visual-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 2.5mm;
+      height: 48mm;
+    }
+
+    .hero-img-card {
+      position: relative;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+      height: 100%;
+    }
+
+    .hero-img-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-img-tag {
+      position: absolute;
+      bottom: 1.5mm;
+      left: 1.5mm;
+      right: 1.5mm;
+      background: rgba(14, 34, 26, 0.88);
+      color: var(--gold-light);
+      font-size: 5.5pt;
+      font-family: var(--font-h);
+      font-weight: 700;
+      padding: 0.8mm 1.5mm;
+      border-radius: 2px;
+      text-align: center;
+      letter-spacing: 0.05em;
+    }
+
+    /* --- ORNAMENTAL SECTION DIVIDER --- */
+    .ornament-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3mm;
+      padding: 1mm 9mm;
+    }
+    .ornament-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(197,154,69,0.1) 0%, rgba(197,154,69,0.6) 50%, rgba(197,154,69,0.1) 100%);
+    }
+    .ornament-diamond {
+      width: 4.5mm;
+      height: 4.5mm;
+      transform: rotate(45deg);
+      border: 1px solid var(--gold);
+      background: var(--gold-tint);
+    }
+
+    /* --- SECTION: AVAILABLE CATTLE CATEGORIES --- */
+    .p-categories {
+      padding: 1.5mm 9mm 2.5mm;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 2.2mm;
+    }
+
+    .section-title h2 {
+      font-family: var(--font-h);
+      font-size: 10pt;
+      font-weight: 800;
+      color: var(--forest-dark);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .section-title p {
+      font-size: 6.5pt;
+      color: var(--muted);
+      margin-top: 0.5mm;
+    }
+
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2.2mm;
+    }
+
+    .cat-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 2.5mm 2.2mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      border-top: 2.5px solid var(--gold);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+    }
+
+    .cat-card:nth-child(2) {
+      border-top-color: var(--terra);
+      background: #FFFDF9;
+    }
+
+    .cat-card:nth-child(3) {
+      border-top-color: var(--forest);
+    }
+
+    .cat-card:nth-child(4) {
+      border-top-color: var(--gold-dark);
+    }
+
+    .cat-icon {
+      font-size: 11pt;
+      line-height: 1;
+      margin-bottom: 1.2mm;
+    }
+
+    .cat-title {
+      font-family: var(--font-h);
+      font-size: 7.2pt;
+      font-weight: 800;
+      color: var(--forest-dark);
+      line-height: 1.2;
+      margin-bottom: 1mm;
+    }
+
+    .cat-points {
+      list-style: none;
+      margin-bottom: 1.5mm;
+    }
+
+    .cat-points li {
+      font-size: 5.8pt;
+      color: var(--charcoal);
+      line-height: 1.35;
+      position: relative;
+      padding-left: 2mm;
+      margin-bottom: 0.6mm;
+    }
+
+    .cat-points li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--gold-dark);
+      font-weight: bold;
+    }
+
+    .cat-tag {
+      background: var(--forest-tint);
+      color: var(--forest);
+      font-size: 5.4pt;
+      font-weight: 700;
+      padding: 0.8mm 1.5mm;
+      border-radius: 2px;
+      text-align: center;
+      display: block;
+      margin-top: auto;
+    }
+
+    /* --- SECTION: BREED PURITY & BUYER ASSURANCES --- */
+    .p-assurances {
+      padding: 2mm 9mm 2.5mm;
+      background: var(--cream-dark);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .assurance-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3.5mm;
+    }
+
+    .assurance-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 2.5mm 3mm;
+    }
+
+    .assurance-box h3 {
+      font-family: var(--font-h);
+      font-size: 7.8pt;
+      font-weight: 800;
+      color: var(--forest);
+      margin-bottom: 1.5mm;
+      display: flex;
+      align-items: center;
+      gap: 1.5mm;
+      border-bottom: 1px solid var(--cream-dark);
+      padding-bottom: 1mm;
+    }
+
+    .assurance-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5mm 2.5mm;
+    }
+
+    .assurance-list li {
+      font-size: 5.9pt;
+      color: var(--charcoal);
+      line-height: 1.3;
+      display: flex;
+      align-items: flex-start;
+      gap: 1.2mm;
+    }
+
+    .assurance-list li .check-mark {
+      color: #16A34A;
+      font-weight: bold;
+      font-size: 7pt;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    /* --- SECTION: VISIT & INSPECTION IN BANASHANKARI / ISRO LAYOUT --- */
+    .p-visit-strip {
+      padding: 2.2mm 9mm;
+      background: linear-gradient(90deg, #FBF6EB 0%, #FAF7F2 100%);
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3mm;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .visit-text h4 {
+      font-family: var(--font-h);
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: var(--terra);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.8mm;
+    }
+
+    .visit-text p {
+      font-size: 6.2pt;
+      line-height: 1.35;
+      color: var(--charcoal);
+    }
+
+    .visit-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2mm;
+      justify-content: flex-end;
+    }
+
+    .visit-badge-pill {
+      background: var(--forest);
+      color: var(--white);
+      font-size: 5.6pt;
+      font-weight: 700;
+      padding: 0.9mm 2.2mm;
+      border-radius: 50px;
+      letter-spacing: 0.03em;
+      display: inline-flex;
+      align-items: center;
+      gap: 1mm;
+    }
+
+    /* --- FOOTER: CONTACT & HOW TO BUY --- */
+    .p-contact-footer {
+      background: var(--forest-dark);
+      padding: 3.5mm 9mm 3mm;
+      color: var(--cream);
+      position: relative;
+    }
+
+    .contact-main-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr 0.75fr;
+      gap: 3.5mm;
+      align-items: center;
+    }
+
+    .phone-block {
+      border-right: 1px solid rgba(197,154,69,0.3);
+      padding-right: 2.5mm;
+    }
+
+    .phone-label {
+      font-family: var(--font-h);
+      font-size: 6.2pt;
+      color: var(--gold-light);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 1mm;
+    }
+
+    .phone-numbers {
+      display: flex;
+      flex-direction: column;
+      gap: 1mm;
+    }
+
+    .phone-link {
+      font-family: var(--font-sub);
+      font-size: 13pt;
+      font-weight: 800;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      line-height: 1.1;
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5mm;
+    }
+
+    .phone-link:hover {
+      color: var(--gold-light);
+    }
+
+    .phone-sub {
+      font-size: 6pt;
+      color: rgba(250,247,242,0.75);
+      margin-top: 1mm;
+    }
+
+    .address-block {
+      padding-right: 2mm;
+    }
+
+    .address-title {
+      font-family: var(--font-h);
+      font-size: 6.5pt;
+      color: var(--gold-light);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 1mm;
+    }
+
+    .address-text {
+      font-size: 6.5pt;
+      line-height: 1.4;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .address-text strong {
+      color: var(--white);
+    }
+
+    .qr-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      background: rgba(255,255,255,0.06);
+      padding: 1.8mm 1.5mm;
+      border-radius: 4px;
+      border: 1px solid var(--gold);
+    }
+
+    .qr-block img {
+      width: 17mm;
+      height: 17mm;
+      border-radius: 2px;
+      background: #FAF7F2;
+      display: block;
+    }
+
+    .qr-caption {
+      font-size: 5.2pt;
+      color: var(--gold-light);
+      font-weight: 700;
+      margin-top: 0.8mm;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    /* Bottom Copyright Strip */
+    .p-legal-bar {
+      background: #08140F;
+      padding: 1.5mm 9mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 5pt;
+      color: rgba(250,247,242,0.45);
+    }
+
+    .p-legal-bar a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    /* ====================================================
+       PRINT OPTIMIZATIONS
+       ==================================================== */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+
+      body {
+        background: transparent;
+        padding: 0;
+        margin: 0;
+        display: block;
+      }
+
+      .screen-toolbar,
+      .screen-note {
+        display: none !important;
+      }
+
+      .pamphlet-page {
+        width: 210mm;
+        height: 297mm;
+        min-height: 297mm;
+        max-height: 297mm;
+        box-shadow: none;
+        page-break-after: avoid;
+        page-break-inside: avoid;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Screen Toolbar for Browsing & Instant Printing -->
+  <div class="screen-toolbar">
+    <button class="btn-action btn-print-main" onclick="window.print()">
+      🖨️ Print / Save as PDF (A4)
+    </button>
+    <a href="https://wa.me/917892002267?text=Hello%2C%20I%20am%20inquiring%20about%20the%20A2%20Gir%20Cow%20Sale%20in%20Banashankari%2C%20ISRO%20Layout" class="btn-action btn-wa-main" target="_blank" rel="noopener">
+      💬 WhatsApp 7892002267
+    </a>
+    <a href="tel:7892002267" class="btn-action" style="background:#E2E8F0; color: #1A202C;">
+      📞 Call 7892002267 / 9886857845
+    </a>
+  </div>
+  <p class="screen-note">A4 Portrait Flyer layout • In print dialog select: Paper Size: A4 | Margins: None | Background Graphics: Enabled</p>
+
+  <!-- ====================================================
+       THE PRINTABLE A4 PAMPHLET
+       ==================================================== -->
+  <article class="pamphlet-page" role="document" aria-label="A2 Gir Cow Sale Pamphlet">
+
+    <!-- ① HEADER BANNER -->
+    <header class="p-header">
+      <div class="header-content">
+        <div class="brand-identity">
+          <div class="brand-logo-badge">
+            <!-- Inline Cow & Vedic Sun Emblem SVG -->
+            <svg viewBox="0 0 100 100" width="100%" height="100%" fill="none">
+              <circle cx="50" cy="50" r="46" stroke="#C59A45" stroke-width="3" fill="none"/>
+              <circle cx="50" cy="50" r="41" stroke="rgba(233,197,117,0.4)" stroke-width="1.5" stroke-dasharray="4,3"/>
+              <!-- Sun Rays -->
+              <path d="M50 8 L50 16 M50 84 L50 92 M8 50 L16 50 M84 50 L92 50 M20 20 L26 26 M74 74 L80 80 M20 80 L26 74 M74 26 L80 20" stroke="#E9C575" stroke-width="2.5" stroke-linecap="round"/>
+              <!-- Majestic Gir Cow Head Silhouette -->
+              <path d="M36 42 C34 30 66 30 64 42 C68 50 69 62 63 68 C58 74 42 74 37 68 C31 62 32 50 36 42 Z" fill="#C06437"/>
+              <!-- Convex Forehead & Curved Horns -->
+              <path d="M38 38 C30 25 24 34 29 44" stroke="#FAF7F2" stroke-width="3" stroke-linecap="round" fill="none"/>
+              <path d="M62 38 C70 25 76 34 71 44" stroke="#FAF7F2" stroke-width="3" stroke-linecap="round" fill="none"/>
+              <!-- Long Drooping Ears -->
+              <path d="M33 46 C25 56 28 66 33 63 Z" fill="#9E4B25"/>
+              <path d="M67 46 C75 56 72 66 67 63 Z" fill="#9E4B25"/>
+              <!-- Hump highlight -->
+              <ellipse cx="50" cy="34" rx="12" ry="5" fill="#E9C575"/>
+            </svg>
+          </div>
+          <div class="brand-text-col">
+            <h1>A2<span>GIR</span>COW</h1>
+            <p>Vedic Heritage • Pure Indian Breed • Dairy Excellence</p>
+          </div>
+        </div>
+
+        <div class="location-pill-box">
+          <div class="location-tag">
+            <span>📍</span> BANASHANKARI &amp; ISRO LAYOUT
+          </div>
+          <div class="location-city">BENGALURU, KARNATAKA</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ② HERO SECTION: HEADLINE, HIGHLIGHTS & PHOTOS -->
+    <section class="p-hero">
+      <div class="hero-info-box">
+        <div class="sale-badge">
+          ★ EXCLUSIVE LIVESTOCK SALE ★
+        </div>
+        <h2 class="hero-headline">
+          AUTHENTIC PUREBRED<br>
+          <span>A2 GIR COWS</span> FOR SALE
+        </h2>
+        <div class="hero-subhead">
+          Original Saurashtra Lineage • High Milk Yielding Dairy Cows
+        </div>
+        <p class="hero-desc">
+          Directly available for inspection and sale at our farm in <strong>ISRO Layout, Banashankari, Bengaluru</strong>. 
+          Renowned for high disease resistance, calm temperament, and nutrition-rich A2 Beta-Casein milk.
+        </p>
+
+        <!-- Key Quick Specifications -->
+        <div class="hero-specs-row">
+          <div class="spec-item">
+            <strong>🥛 12 – 18+ Litres / Day</strong>
+            <span>High lactation daily milk capacity</span>
+          </div>
+          <div class="spec-item">
+            <strong>🧬 100% Pure A2 Protein</strong>
+            <span>Rich fat content (4.5% – 5.5%+)</span>
+          </div>
+          <div class="spec-item">
+            <strong>🛡️ Certified Healthy</strong>
+            <span>FMD, HS &amp; BQ vaccinated &amp; dewormed</span>
+          </div>
+          <div class="spec-item">
+            <strong>🤝 Live Milking Verification</strong>
+            <span>Inspect &amp; milk 2-3 times before buying</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photographic Visuals of Purebred Gir Cow & Calf — REAL FARM PHOTOS -->
+      <div class="hero-visual-grid">
+        <div class="hero-img-card">
+          <img src="assets/images/sale/cow-farm-herd.jpg" alt="Purebred Desi Gir Cows at our Farm in Banashankari Bengaluru">
+          <div class="hero-img-tag">Our Farm Herd — Banashankari</div>
+        </div>
+        <div class="hero-img-card">
+          <img src="assets/images/sale/cow-close-portrait.jpg" alt="Majestic Purebred Gir Cow Close Portrait">
+          <div class="hero-img-tag">Authentic Gir Breed</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="ornament-bar">
+      <div class="ornament-line"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-line"></div>
+    </div>
+
+    <!-- ③ AVAILABLE CATTLE CATEGORIES -->
+    <section class="p-categories">
+
+      <!-- 4-Photo Real Farm Gallery Strip -->
+      <div style="display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:2mm; margin-bottom:3mm; height:32mm;">
+        <div style="border-radius:4px; overflow:hidden; border:1.5px solid var(--gold); box-shadow:0 3px 10px rgba(0,0,0,0.15); position:relative;">
+          <img src="assets/images/sale/cow-farm-herd.jpg" alt="Gir Cow Herd at Farm" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(11,31,22,0.88));padding:1.5mm;font-size:5pt;font-family:var(--font-h);font-weight:700;color:var(--gold-light);text-align:center;letter-spacing:0.05em;">Our Herd</div>
+        </div>
+        <div style="border-radius:4px; overflow:hidden; border:1.5px solid var(--gold); box-shadow:0 3px 10px rgba(0,0,0,0.15); position:relative;">
+          <img src="assets/images/sale/cow-close-portrait.jpg" alt="Gir Cow Close Portrait" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(11,31,22,0.88));padding:1.5mm;font-size:5pt;font-family:var(--font-h);font-weight:700;color:var(--gold-light);text-align:center;letter-spacing:0.05em;">Gir Breed</div>
+        </div>
+        <div style="border-radius:4px; overflow:hidden; border:1.5px solid var(--gold); box-shadow:0 3px 10px rgba(0,0,0,0.15); position:relative;">
+          <img src="assets/images/sale/cow-spotted-breed.jpg" alt="Spotted Gir Cow Breed" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(11,31,22,0.88));padding:1.5mm;font-size:5pt;font-family:var(--font-h);font-weight:700;color:var(--gold-light);text-align:center;letter-spacing:0.05em;">Spotted Lineage</div>
+        </div>
+        <div style="border-radius:4px; overflow:hidden; border:1.5px solid var(--gold); box-shadow:0 3px 10px rgba(0,0,0,0.15); position:relative;">
+          <img src="assets/images/sale/cow-farm-wide.jpg" alt="Wide View Gir Cow Farm" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(11,31,22,0.88));padding:1.5mm;font-size:5pt;font-family:var(--font-h);font-weight:700;color:var(--gold-light);text-align:center;letter-spacing:0.05em;">Our Farm</div>
+        </div>
+      </div>
+
+      <div class="section-title">
+        <h2>Available Cattle For Sale &bull; Direct Farm Selection</h2>
+        <p>Hand-picked, well-nourished with natural green fodder, docile temperament, and verified ancestry</p>
+      </div>
+
+      <div class="categories-grid">
+        <!-- Category 1 -->
+        <div class="cat-card">
+          <div>
+            <div class="cat-icon">🐄</div>
+            <div class="cat-title">Milking Cows with Calf</div>
+            <ul class="cat-points">
+              <li>1st &amp; 2nd lactation stage</li>
+              <li>Active female/male calf by side</li>
+              <li>Daily yield: 12 – 16+ Litres</li>
+              <li>Docile, hand-milked daily</li>
+            </ul>
+          </div>
+          <span class="cat-tag">Ready For Dairy / Home</span>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="cat-card">
+          <div>
+            <div class="cat-icon">🌾</div>
+            <div class="cat-title">Pregnant Heifers (Gaavan)</div>
+            <ul class="cat-points">
+              <li>6 to 8 months pregnant</li>
+              <li>High-yielding pedigree dams</li>
+              <li>Strong bone structure &amp; hump</li>
+              <li>Veterinary verified pregnancy</li>
+            </ul>
+          </div>
+          <span class="cat-tag" style="background:#FFF0E6; color:var(--terra);">Prime Bloodline</span>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="cat-card">
+          <div>
+            <div class="cat-icon">🌿</div>
+            <div class="cat-title">Pure Gir Calves (Bachhda)</div>
+            <ul class="cat-points">
+              <li>Age 6 to 14 months</li>
+              <li>Raised on whole mother milk</li>
+              <li>Both Heifers &amp; Bulls available</li>
+              <li>Complete immunization record</li>
+            </ul>
+          </div>
+          <span class="cat-tag">Ideal for Farm Startup</span>
+        </div>
+
+        <!-- Category 4 -->
+        <div class="cat-card">
+          <div>
+            <div class="cat-icon">👑</div>
+            <div class="cat-title">Pedigree Stud Bulls (Nandi)</div>
+            <ul class="cat-points">
+              <li>High-yielding maternal lineage</li>
+              <li>Prominent convex dome &amp; hump</li>
+              <li>Long curled pendulous ears</li>
+              <li>Supreme genetic potential</li>
+            </ul>
+          </div>
+          <span class="cat-tag">For Goshala Breeding</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ④ BREED PURITY & HEALTH ASSURANCES -->
+    <section class="p-assurances">
+      <div class="assurance-cols">
+        <!-- Physical Hallmarks -->
+        <div class="assurance-box">
+          <h3>
+            <span>🐂</span> Authentic Gir Breed Characteristics
+          </h3>
+          <ul class="assurance-list">
+            <li>
+              <span class="check-mark">✔</span>
+              <span><strong>Convex Forehead:</strong> Distinct rounded domed skull shielding brain</span>
+            </li>
+            <li>
+              <span class="check-mark">✔</span>
+              <span><strong>Curved Horns:</strong> Gracefully sweeping backward and outwards</span>
+            </li>
+            <li>
+              <span class="check-mark">✔</span>
+              <span><strong>Pendulous Ears:</strong> Long, curled leaf-like drooping ears</span>
+            </li>
+            <li>
+              <span class="check-mark">✔</span>
+              <span><strong>Surya Ketu Nadi:</strong> Prominent Vedic hump absorbing solar energy</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Health & Trust Guarantees -->
+        <div class="assurance-box">
+          <h3>
+            <span>🛡️</span> Health, Veterinary &amp; Buying Guarantees
+          </h3>
+          <ul class="assurance-list">
+            <li>
+              <span class="check-mark">✔</span>
+              <span><strong>Live Milking Test:</strong> Milk the cow personally before taking delivery</span>
+            </li>
+            <li>
+              <span class="check-mark">✔</span>
+              <span><strong>100% Disease Free:</strong> Vaccinated against FMD, HS, BQ, Brucella</span>
+            </li>
+            <li>
+              <span class="check-mark">✔</span>
+              <span><strong>Natural Diet:</strong> Fed clean green maize, silage, dry fodder &amp; minerals</span>
+            </li>
+            <li>
+              <span class="check-mark">✔</span>
+              <span><strong>Safe Transport:</strong> Doorstep cattle transit assistance across Karnataka</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑤ SCAN TO ENQUIRE — QR CODE CTA BANNER -->
+    <section style="padding:2.5mm 9mm; background:linear-gradient(135deg, #0E221A 0%, #163327 60%, #1F4F39 100%); border-top:2px solid var(--gold); border-bottom:2px solid var(--gold); display:grid; grid-template-columns:1fr auto 1fr; gap:4mm; align-items:center;">
+
+      <!-- Left: How to Buy Steps -->
+      <div>
+        <div style="font-family:var(--font-h); font-size:7pt; font-weight:800; color:var(--gold-light); letter-spacing:0.14em; text-transform:uppercase; margin-bottom:1.8mm;">📲 How to Enquire &amp; Buy</div>
+        <div style="display:flex; flex-direction:column; gap:1.2mm;">
+          <div style="display:flex; align-items:center; gap:1.5mm;">
+            <div style="width:4.5mm; height:4.5mm; border-radius:50%; background:var(--gold); display:flex; align-items:center; justify-content:center; font-size:5pt; font-weight:800; color:var(--forest-dark); flex-shrink:0;">1</div>
+            <span style="font-size:6pt; color:rgba(250,247,242,0.9); line-height:1.3;"><strong style="color:var(--white);">Scan</strong> the QR or call 7892002267</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:1.5mm;">
+            <div style="width:4.5mm; height:4.5mm; border-radius:50%; background:var(--gold); display:flex; align-items:center; justify-content:center; font-size:5pt; font-weight:800; color:var(--forest-dark); flex-shrink:0;">2</div>
+            <span style="font-size:6pt; color:rgba(250,247,242,0.9); line-height:1.3;"><strong style="color:var(--white);">Get photos &amp; video</strong> of the cow on WhatsApp</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:1.5mm;">
+            <div style="width:4.5mm; height:4.5mm; border-radius:50%; background:var(--gold); display:flex; align-items:center; justify-content:center; font-size:5pt; font-weight:800; color:var(--forest-dark); flex-shrink:0;">3</div>
+            <span style="font-size:6pt; color:rgba(250,247,242,0.9); line-height:1.3;"><strong style="color:var(--white);">Visit farm,</strong> milk the cow &amp; take home!</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Centre: Big QR Code -->
+      <div style="display:flex; flex-direction:column; align-items:center; gap:1.5mm;">
+        <div style="background:white; padding:2.5mm; border-radius:6px; border:2.5px solid var(--gold); box-shadow:0 4px 16px rgba(0,0,0,0.35);">
+          <img src="assets/images/sale/whatsapp-qr.png" alt="Scan QR to Enquire about A2 Gir Cow Sale on WhatsApp" style="width:28mm; height:28mm; display:block;">
+        </div>
+        <div style="font-family:var(--font-h); font-size:5.8pt; font-weight:800; color:var(--gold-light); letter-spacing:0.1em; text-transform:uppercase; text-align:center;">Scan to Enquire</div>
+        <div style="font-size:5pt; color:rgba(250,247,242,0.7); text-align:center;">Opens WhatsApp instantly</div>
+      </div>
+
+      <!-- Right: Assurances -->
+      <div style="text-align:right;">
+        <div style="font-family:var(--font-h); font-size:7pt; font-weight:800; color:var(--gold-light); letter-spacing:0.14em; text-transform:uppercase; margin-bottom:1.8mm;">🐄 Buyer Guarantees</div>
+        <div style="display:flex; flex-direction:column; gap:1mm; align-items:flex-end;">
+          <div style="font-size:6pt; color:rgba(250,247,242,0.9); display:flex; align-items:center; gap:1mm; justify-content:flex-end;"><span style="color:#4ADE80; font-size:7pt;">✔</span> <span>Live milking demo before buying</span></div>
+          <div style="font-size:6pt; color:rgba(250,247,242,0.9); display:flex; align-items:center; gap:1mm; justify-content:flex-end;"><span style="color:#4ADE80; font-size:7pt;">✔</span> <span>Vet health &amp; vaccine records</span></div>
+          <div style="font-size:6pt; color:rgba(250,247,242,0.9); display:flex; align-items:center; gap:1mm; justify-content:flex-end;"><span style="color:#4ADE80; font-size:7pt;">✔</span> <span>Safe transport across Karnataka</span></div>
+          <div style="font-size:6pt; color:rgba(250,247,242,0.9); display:flex; align-items:center; gap:1mm; justify-content:flex-end;"><span style="color:#4ADE80; font-size:7pt;">✔</span> <span>WhatsApp video call option</span></div>
+        </div>
+        <div style="margin-top:2mm; font-family:var(--font-sub); font-size:9pt; font-weight:800; color:var(--white); border:1px solid var(--gold); border-radius:3px; padding:1mm 2.5mm; display:inline-block; background:rgba(197,154,69,0.15);">
+          📞 7892002267
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ⑥ VISIT BANASHANKARI / ISRO LAYOUT FARM STRIP -->
+    <section class="p-visit-strip">
+      <div class="visit-text">
+        <h4>VISIT OUR DAIRY FARM IN BANASHANKARI / ISRO LAYOUT</h4>
+        <p>
+          We invite you and your family to visit our goshala in person! Touch and inspect the cows, check their calm temperament, observe the milking process, and choose the perfect cow for your home or dairy.
+        </p>
+      </div>
+      <div class="visit-badges">
+        <span class="visit-badge-pill">🕒 Open 7 AM &ndash; 7 PM Everyday</span>
+        <span class="visit-badge-pill">📹 WhatsApp Video Call Available</span>
+        <span class="visit-badge-pill">🚚 Safe Transport Support</span>
+      </div>
+    </section>
+
+    <!-- ⑥ CONTACT, BOOKING & WHATSAPP HUB -->
+    <footer class="p-contact-footer">
+      <div class="contact-main-grid">
+        
+        <!-- Contact Helpline -->
+        <div class="phone-block">
+          <div class="phone-label">Direct Farm Helpline &amp; WhatsApp</div>
+          <div class="phone-numbers">
+            <a href="tel:7892002267" class="phone-link">
+              <span style="color:var(--gold-light);">📞</span> 7892002267
+            </a>
+            <a href="tel:9886857845" class="phone-link">
+              <span style="color:var(--gold-light);">📞</span> 9886857845
+            </a>
+          </div>
+          <div class="phone-sub">
+            Tap or Call to book a farm visit or request pricing &amp; video clips
+          </div>
+        </div>
+
+        <!-- Address & Email -->
+        <div class="address-block">
+          <div class="address-title">Farm Location &amp; Inquiries</div>
+          <p class="address-text">
+            <strong>ISRO Layout, Banashankari</strong><br>
+            Bengaluru, Karnataka &ndash; 560078<br>
+            Email: <strong style="color:var(--gold-light);">support@A2GirCowCurd.in</strong><br>
+            <span style="font-size: 5.8pt; color: rgba(250,247,242,0.75);">Delivery/Pickup: Bengaluru, Vijaynagar, Peenya, Dasarahalli &amp; all Karnataka</span>
+          </p>
+        </div>
+
+        <!-- Prominent QR Code — Enquire & Buy Online -->
+        <div style="display:flex; flex-direction:column; align-items:center; text-align:center; background:linear-gradient(135deg,rgba(197,154,69,0.18) 0%,rgba(197,154,69,0.08) 100%); border:2px solid var(--gold); border-radius:6px; padding:2.5mm 2mm; gap:1.2mm;">
+          <div style="font-family:var(--font-h); font-size:5.8pt; font-weight:800; color:var(--gold-light); letter-spacing:0.12em; text-transform:uppercase;">📲 Enquire Online</div>
+          <img src="assets/images/sale/whatsapp-qr.png" alt="Scan QR to Enquire about A2 Gir Cow Sale on WhatsApp" style="width:22mm; height:22mm; border-radius:3px; background:#FAF7F2; display:block; border:2px solid var(--white);">
+          <div style="font-size:5pt; color:var(--gold-light); font-weight:700; text-transform:uppercase; letter-spacing:0.05em;">Scan &amp; WhatsApp</div>
+          <div style="font-size:4.8pt; color:rgba(250,247,242,0.75); line-height:1.3;">Get price &amp; video clips<br>Book farm visit</div>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- ⑦ BOTTOM LEGAL STRIP -->
+    <div class="p-legal-bar">
+      <div>&copy; 2026 A2GirCurd &bull; Traditional Desi Gir Cow Dairy &amp; Cattle Breeding Farm, Bengaluru</div>
+      <div>Official Inquiries: <a href="mailto:support@A2GirCowCurd.in">support@A2GirCowCurd.in</a> &bull; 7892002267 / 9886857845</div>
+    </div>
+
+  </article>
+
+</body>
+</html>

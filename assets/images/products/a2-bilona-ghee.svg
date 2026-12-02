@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Golden Ghee Gradients -->
+    <linearGradient id="gheeFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F" />
+      <stop offset="50%" stop-color="#FFB300" />
+      <stop offset="100%" stop-color="#FF8F00" />
+    </linearGradient>
+    <linearGradient id="gheeJarGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.7" />
+      <stop offset="40%" stop-color="#FFE082" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="clothCover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F2" />
+      <stop offset="60%" stop-color="#E8DFD3" />
+      <stop offset="100%" stop-color="#C2B29F" />
+    </linearGradient>
+    <filter id="gheeShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1E3A2F" flood-opacity="0.14" />
+    </filter>
+  </defs>
+
+  <!-- Shadow Base -->
+  <ellipse cx="200" cy="315" rx="105" ry="16" fill="#1E3A2F" opacity="0.1" />
+
+  <g filter="url(#gheeShadow)">
+    <!-- Golden Ghee Content in Jar -->
+    <rect x="135" y="140" width="130" height="140" rx="16" fill="url(#gheeFill)" />
+    
+    <!-- Granular texture hints (*Danedar*) -->
+    <circle cx="160" cy="180" r="3" fill="#FFF9C4" opacity="0.8" />
+    <circle cx="185" cy="165" r="4" fill="#FFF9C4" opacity="0.7" />
+    <circle cx="215" cy="190" r="3.5" fill="#FFF9C4" opacity="0.8" />
+    <circle cx="235" cy="170" r="2.5" fill="#FFF9C4" opacity="0.7" />
+    <circle cx="170" cy="225" r="3" fill="#FFF9C4" opacity="0.7" />
+    <circle cx="220" cy="235" r="3" fill="#FFF9C4" opacity="0.8" />
+
+    <!-- Glass Jar Outer Outline -->
+    <rect x="130" y="130" width="140" height="160" rx="20" fill="url(#gheeJarGlass)" stroke="#E5DDD3" stroke-width="2" />
+    <!-- Glass Reflections -->
+    <path d="M140 150 L140 270" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.6" />
+    <path d="M148 155 L148 260" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.4" />
+
+    <!-- Jar Label -->
+    <rect x="145" y="175" width="110" height="75" rx="8" fill="#1E3A2F" stroke="#C59A45" stroke-width="1.5" />
+    <text x="200" y="200" font-family="'Cinzel', serif" font-size="10" font-weight="700" fill="#E4BC6C" text-anchor="middle">A2 GIR GHEE</text>
+    <text x="200" y="214" font-family="'Marcellus', serif" font-size="7" font-weight="600" fill="#FFFFFF" text-anchor="middle">PURE DESI COW GHEE</text>
+    <path d="M165 224 H235" stroke="#C59A45" stroke-width="0.8" />
+    <text x="200" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" font-weight="600" fill="#E9C46A" text-anchor="middle">TRADITIONAL PURITY</text>
+
+    <!-- Traditional Cloth Jar Lid -->
+    <path d="M150 135 C150 110, 250 110, 250 135 Z" fill="url(#clothCover)" />
+    <!-- Fluted Cloth Ruffles -->
+    <path d="M140 135 Q150 145 160 135 Q170 145 180 135 Q190 145 200 135 Q210 145 220 135 Q230 145 240 135 Q250 145 260 135" fill="url(#clothCover)" stroke="#A0522D" stroke-width="1" />
+    
+    <!-- Red Sacred Thread Tie -->
+    <rect x="145" y="130" width="110" height="6" rx="2" fill="#D32F2F" />
+    <path d="M196 136 L190 156 M204 136 L210 156" stroke="#D32F2F" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+</svg>

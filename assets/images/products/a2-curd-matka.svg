@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="curdPotGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C27045" />
+      <stop offset="50%" stop-color="#A0522D" />
+      <stop offset="100%" stop-color="#6E3415" />
+    </linearGradient>
+    <linearGradient id="curdCreamGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="80%" stop-color="#FAF7F2" />
+      <stop offset="100%" stop-color="#EBE3D3" />
+    </linearGradient>
+    <filter id="curdShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1E3A2F" flood-opacity="0.14" />
+    </filter>
+  </defs>
+
+  <!-- Shadow Base -->
+  <ellipse cx="200" cy="310" rx="120" ry="18" fill="#1E3A2F" opacity="0.1" />
+
+  <!-- Earthen Matka Body -->
+  <g filter="url(#curdShadow)">
+    <path d="M125 150 
+             C115 190, 100 240, 130 280 
+             C155 310, 245 310, 270 280 
+             C300 240, 285 190, 275 150 
+             C260 135, 230 130, 200 130 
+             C170 130, 140 135, 125 150 Z" 
+          fill="url(#curdPotGrad)" />
+
+    <!-- Traditional Clay Lines -->
+    <path d="M116 215 C150 240, 250 240, 284 215" stroke="#7A3816" stroke-width="2" fill="none" opacity="0.6" />
+    <path d="M126 255 C160 275, 240 275, 274 255" stroke="#7A3816" stroke-width="1.8" fill="none" opacity="0.5" />
+
+    <!-- Pot Neck & Top Rim -->
+    <ellipse cx="200" cy="140" rx="72" ry="16" fill="#8C411E" />
+    <ellipse cx="200" cy="136" rx="66" ry="13" fill="url(#curdPotGrad)" />
+
+    <!-- Jute Cord Wrap -->
+    <path d="M136 142 Q200 152 264 142" stroke="#D8B15F" stroke-width="3" fill="none" stroke-linecap="round" />
+    <circle cx="200" cy="149" r="4" fill="#9E782F" />
+
+    <!-- Thick Set Curd Top -->
+    <ellipse cx="200" cy="133" rx="60" ry="11" fill="url(#curdCreamGrad)" />
+    <!-- Cream Swirl -->
+    <path d="M165 133 C180 128, 220 137, 240 132" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none" />
+  </g>
+
+  <!-- Traditional Seal Stamp on Pot -->
+  <g transform="translate(178, 200)">
+    <circle cx="22" cy="22" r="18" fill="none" stroke="#C59A45" stroke-width="1.5" stroke-dasharray="2,2" />
+    <text x="22" y="20" font-family="'Cinzel', serif" font-size="8" font-weight="700" fill="#C59A45" text-anchor="middle">100%</text>
+    <text x="22" y="28" font-family="'Marcellus', serif" font-size="7" font-weight="600" fill="#C59A45" text-anchor="middle">A2 GIR</text>
+  </g>
+</svg>
