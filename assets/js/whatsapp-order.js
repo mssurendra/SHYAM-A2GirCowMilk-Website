@@ -172,14 +172,30 @@ function initOrderModal() {
   if (orderForm) {
     orderForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const product = document.querySelector('#orderProductSelect')?.value || 'A2 Gir Cow Milk';
-      const quantity = document.querySelector('#orderQuantity')?.value || '1 Litre Milk';
-      const name = document.querySelector('#orderCustomerName')?.value || 'Customer';
-      const locality = document.querySelector('#orderLocality')?.value || 'ISRO Layout / Vijaynagar / Peenya';
+      
+const product = document.querySelector('#orderProductSelect').value || 'A2 Gir Cow Milk';
+const quantity = document.querySelector('#orderQuantity').value || 'Not selected';
+const name = document.querySelector('#orderCustomerName').value.trim();
+const mobile = document.querySelector('#orderMobile').value.trim();
+const deliveryDate = document.querySelector('#orderDeliveryDate').value;
+const locality = document.querySelector('#orderLocality').value.trim();
 
-      const message = `Namaste ${A2_CONFIG.BRAND_NAME}!%0A%0A*New Order Request:*%0A• *Product:* ${product}%0A• *Quantity/Size:* ${quantity}%0A• *Customer Name:* ${name}%0A• *Locality/City:* ${locality}%0A%0APlease confirm batch availability and details.`;
+const message = `Namaste ${A2_CONFIG.BRAND_NAME}!
 
-      window.open(getWhatsAppUrl(decodeURIComponent(message)), '_blank');
+*NEW ORDER REQUEST*
+
+*Customer Name:* ${name}
+*Mobile Number:* ${mobile}
+*Product:* ${product}
+*Quantity/Size:* ${quantity}
+*Preferred Delivery Date:* ${deliveryDate}
+*Delivery Location:* ${locality}
+
+Please confirm product availability and order details.
+
+Thank you!`;
+
+     window.open(getWhatsAppUrl(message), '_blank');
       closeModal();
     });
   }
