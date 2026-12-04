@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A2 Gir Cow Milk - Promotional Pamphlet | SHYAM A2Gir Cow's Milk</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/logo/shyam-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ====================================================
+       PAMPHLET DESIGN — A4 Portrait (210mm × 297mm)
+       Brand: SHYAM A2Gir Cow's Milk | Product: A2 Gir Cow Milk
+       ==================================================== */
+
+    /* --- Design Tokens (Mirror of website brand) --- */
+    :root {
+      --forest:        #1E3A2F;
+      --forest-dark:   #12241D;
+      --forest-light:  #2D5444;
+      --forest-tint:   #EEF4F1;
+      --gold:          #C59A45;
+      --gold-light:    #E4BC6C;
+      --gold-dark:     #9A752B;
+      --terra:         #A0522D;
+      --terra-light:   #C27045;
+      --cream:         #FAF7F2;
+      --cream-dark:    #F0ECE3;
+      --white:         #FFFFFF;
+      --charcoal:      #2C3531;
+      --muted:         #5F6B66;
+      --border:        #E5DDD3;
+      --wa-green:      #25D366;
+      --font-h:        'Cinzel', Georgia, serif;
+      --font-sub:      'Marcellus', Georgia, serif;
+      --font-body:     'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* --- Screen Reset --- */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-body);
+      background: #ccc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+      padding: 2rem 1rem 3rem;
+    }
+
+    /* --- Print Controls (screen only) --- */
+    .screen-controls {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn-print {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.65rem 1.8rem;
+      border-radius: 50px;
+      cursor: pointer;
+      border: none;
+      transition: 0.2s;
+    }
+    .btn-print-primary {
+      background: var(--forest);
+      color: var(--cream);
+    }
+    .btn-print-primary:hover { background: var(--forest-dark); }
+    .btn-print-secondary {
+      background: var(--gold);
+      color: var(--forest);
+    }
+    .btn-print-secondary:hover { background: var(--gold-dark); color: var(--cream); }
+    .screen-hint {
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      color: #555;
+      text-align: center;
+    }
+
+    /* ====================================================
+       THE PAMPHLET SHELL
+       A4 = 210mm × 297mm | at 96dpi screen preview
+       ==================================================== */
+    .pamphlet {
+      width: 210mm;
+      min-height: 297mm;
+      background: var(--cream);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.25);
+      display: flex;
+      flex-direction: column;
+      page-break-after: always;
+    }
+
+    /* ====================================================
+       HEADER BAND — Deep Forest Green
+       ==================================================== */
+    .pam-header {
+      background: var(--forest);
+      padding: 9mm 12mm 8mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6mm;
+      position: relative;
+      overflow: hidden;
+    }
+    /* decorative circles */
+    .pam-header::before {
+      content: '';
+      position: absolute;
+      top: -18mm; right: -14mm;
+      width: 55mm; height: 55mm;
+      border-radius: 50%;
+      background: rgba(197,154,69,0.12);
+    }
+    .pam-header::after {
+      content: '';
+      position: absolute;
+      bottom: -10mm; left: 35%;
+      width: 35mm; height: 35mm;
+      border-radius: 50%;
+      background: rgba(197,154,69,0.07);
+    }
+
+    .logo-wrap img {
+      height: 14mm;
+      width: auto;
+      filter: brightness(0) invert(1);
+      display: block;
+    }
+    .header-tagline-col {
+      text-align: right;
+    }
+    .header-tagline-col .tagline-main {
+      font-family: var(--font-h);
+      font-size: 10pt;
+      font-weight: 900;
+      color: var(--gold-light);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+    .header-tagline-col .tagline-main .tagline-sub {
+      display: block;
+      font-size: 7pt;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+    }
+    .header-tagline-col .tagline-dots {
+      font-family: var(--font-sub);
+      font-size: 6.5pt;
+      color: rgba(250,247,242,0.55);
+      letter-spacing: 0.1em;
+      margin-top: 1mm;
+    }
+
+    /* ====================================================
+       HERO SECTION — Gradient + Cow Image + Headline
+       ==================================================== */
+    .pam-hero {
+      background: linear-gradient(165deg, #EEF4F1 0%, #DFF0E6 45%, #C8E4D3 100%);
+      padding: 9mm 12mm 7mm;
+      display: grid;
+      grid-template-columns: 1fr 58mm;
+      align-items: center;
+      gap: 6mm;
+      position: relative;
+      overflow: hidden;
+    }
+    .pam-hero::before {
+      content: '';
+      position: absolute;
+      top: -8mm; right: 55mm;
+      width: 30mm; height: 30mm;
+      border-radius: 50%;
+      background: rgba(197,154,69,0.1);
+    }
+
+    .hero-text .eyebrow {
+      font-family: var(--font-sub);
+      font-size: 6pt;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--terra);
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+      margin-bottom: 3mm;
+    }
+    .hero-text .eyebrow::before,
+    .hero-text .eyebrow::after {
+      content: '';
+      display: inline-block;
+      height: 0.8px;
+      width: 8mm;
+      background: var(--gold);
+    }
+    .hero-text h1 {
+      font-family: var(--font-h);
+      font-size: 20pt;
+      font-weight: 800;
+      color: var(--forest);
+      line-height: 1.15;
+      margin-bottom: 2.5mm;
+    }
+    .hero-text h1 span {
+      color: var(--terra);
+    }
+    .hero-text .hero-sub {
+      font-family: var(--font-sub);
+      font-size: 10pt;
+      color: var(--forest-light);
+      letter-spacing: 0.12em;
+      margin-bottom: 4mm;
+    }
+    .hero-text .hero-desc {
+      font-size: 7.5pt;
+      color: var(--charcoal);
+      line-height: 1.65;
+      max-width: 80mm;
+    }
+
+    .hero-image-col {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-image-col img {
+      width: 54mm;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 4mm 8mm rgba(30,58,47,0.15));
+    }
+
+    /* Gold divider */
+    .pam-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3mm;
+      padding: 2.5mm 0;
+    }
+    .pam-divider::before,
+    .pam-divider::after {
+      content: '';
+      flex: 1;
+      height: 0.8px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .pam-divider svg {
+      width: 5mm;
+      height: 5mm;
+      fill: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* ====================================================
+       COW FARM VISUAL BAND
+       ==================================================== */
+    .pam-farm-band {
+      background: linear-gradient(135deg, #EEF4F1 0%, #DFF0E6 100%);
+      padding: 3mm 12mm;
+    }
+    .farm-band-inner {
+      display: flex;
+      align-items: center;
+      gap: 6mm;
+      border: 1px solid rgba(197,154,69,0.3);
+      border-radius: 6mm;
+      padding: 4mm 6mm;
+      background: rgba(255,255,255,0.6);
+    }
+    .farm-band-image {
+      flex-shrink: 0;
+      width: 36mm;
+    }
+    .farm-band-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 3mm;
+    }
+    .farm-band-text h3 {
+      font-family: var(--font-h);
+      font-size: 9pt;
+      color: var(--forest);
+      margin-bottom: 1.5mm;
+    }
+    .farm-band-text p {
+      font-size: 7pt;
+      color: var(--charcoal);
+      line-height: 1.6;
+    }
+
+    /* ====================================================
+       PRODUCT FEATURES GRID
+       ==================================================== */
+    .pam-features {
+      padding: 5mm 12mm;
+      background: var(--white);
+    }
+    .features-heading {
+      font-family: var(--font-h);
+      font-size: 10pt;
+      color: var(--forest);
+      text-align: center;
+      margin-bottom: 4mm;
+      letter-spacing: 0.05em;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3mm;
+    }
+    .feature-card {
+      background: var(--forest-tint);
+      border: 1px solid rgba(197,154,69,0.2);
+      border-radius: 4mm;
+      padding: 3.5mm 3mm;
+      text-align: center;
+    }
+    .feature-card .f-icon {
+      font-size: 14pt;
+      line-height: 1;
+      margin-bottom: 2mm;
+      display: block;
+    }
+    .feature-card .f-title {
+      font-family: var(--font-sub);
+      font-size: 7pt;
+      font-weight: 600;
+      color: var(--forest);
+      margin-bottom: 1mm;
+      display: block;
+    }
+    .feature-card .f-desc {
+      font-size: 6pt;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ====================================================
+       PRICING & PACKS
+       ==================================================== */
+    .pam-pricing {
+      padding: 5mm 12mm;
+      background: var(--cream-dark);
+    }
+    .pricing-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4mm;
+      align-items: stretch;
+    }
+    .pricing-box {
+      background: var(--white);
+      border: 2px solid var(--forest);
+      border-radius: 5mm;
+      padding: 4mm 5mm;
+      position: relative;
+      overflow: hidden;
+    }
+    .pricing-box::after {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 18mm; height: 18mm;
+      background: var(--forest-tint);
+      border-bottom-left-radius: 50%;
+    }
+    .pricing-box .pack-label {
+      font-family: var(--font-sub);
+      font-size: 6.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--terra);
+      margin-bottom: 2mm;
+      display: block;
+    }
+    .pricing-box .pack-size {
+      font-family: var(--font-h);
+      font-size: 13pt;
+      color: var(--forest);
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 1.5mm;
+    }
+    .pricing-box .pack-price {
+      font-family: var(--font-h);
+      font-size: 18pt;
+      color: var(--terra);
+      font-weight: 800;
+      line-height: 1;
+    }
+    .pricing-box .pack-note {
+      font-size: 6pt;
+      color: var(--muted);
+      margin-top: 2mm;
+      line-height: 1.4;
+    }
+
+    .pricing-info {
+      background: var(--forest);
+      border-radius: 5mm;
+      padding: 4mm 5mm;
+      color: var(--cream);
+    }
+    .pricing-info h4 {
+      font-family: var(--font-h);
+      font-size: 8.5pt;
+      color: var(--gold-light);
+      margin-bottom: 3mm;
+    }
+    .pricing-info ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8mm;
+    }
+    .pricing-info li {
+      font-size: 6.5pt;
+      color: rgba(250,247,242,0.85);
+      display: flex;
+      align-items: flex-start;
+      gap: 2mm;
+      line-height: 1.4;
+    }
+    .pricing-info li::before {
+      content: '✦';
+      color: var(--gold-light);
+      font-size: 5.5pt;
+      flex-shrink: 0;
+      margin-top: 0.5mm;
+    }
+
+    /* ====================================================
+       HOW TO ORDER
+       ==================================================== */
+    .pam-order {
+      padding: 5mm 12mm;
+      background: var(--white);
+    }
+    .order-heading {
+      font-family: var(--font-h);
+      font-size: 10pt;
+      color: var(--forest);
+      text-align: center;
+      margin-bottom: 4mm;
+    }
+    .order-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3mm;
+    }
+    .order-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 2mm;
+    }
+    .step-num {
+      width: 8mm;
+      height: 8mm;
+      border-radius: 50%;
+      background: var(--forest);
+      color: var(--gold-light);
+      font-family: var(--font-h);
+      font-size: 8pt;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .order-step .step-title {
+      font-family: var(--font-sub);
+      font-size: 7pt;
+      font-weight: 600;
+      color: var(--forest);
+    }
+    .order-step .step-desc {
+      font-size: 6pt;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* ====================================================
+       CONTACT & SERVICE AREA BAND
+       ==================================================== */
+    .pam-contact {
+      background: var(--forest);
+      padding: 5mm 12mm;
+      color: var(--cream);
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 4mm;
+      align-items: start;
+    }
+    .contact-col h5 {
+      font-family: var(--font-h);
+      font-size: 7pt;
+      color: var(--gold-light);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 2.5mm;
+      padding-bottom: 1.5mm;
+      border-bottom: 1px solid rgba(197,154,69,0.3);
+    }
+    .contact-col p,
+    .contact-col a {
+      font-size: 7pt;
+      color: rgba(250,247,242,0.85);
+      line-height: 1.6;
+      text-decoration: none;
+      display: block;
+    }
+    .contact-col a:hover { color: var(--gold-light); }
+    .contact-col .big-num {
+      font-family: var(--font-sub);
+      font-size: 9pt;
+      color: var(--cream);
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+    .wa-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.5mm;
+      background: var(--wa-green);
+      color: var(--white);
+      font-size: 6.5pt;
+      font-weight: 700;
+      border-radius: 50px;
+      padding: 1mm 3mm;
+      margin-top: 2mm;
+      letter-spacing: 0.05em;
+    }
+    .area-chip {
+      display: inline-block;
+      background: rgba(197,154,69,0.2);
+      border: 1px solid rgba(197,154,69,0.3);
+      color: var(--gold-light);
+      font-size: 6pt;
+      border-radius: 50px;
+      padding: 0.8mm 2.5mm;
+      margin: 0.5mm;
+    }
+
+    /* ====================================================
+       CTA FOOTER BAND
+       ==================================================== */
+    .pam-cta {
+      background: linear-gradient(135deg, var(--terra) 0%, #7A3D1E 100%);
+      padding: 5.5mm 12mm;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .pam-cta::before {
+      content: '';
+      position: absolute;
+      top: -10mm; left: -8mm;
+      width: 40mm; height: 40mm;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+    }
+    .pam-cta::after {
+      content: '';
+      position: absolute;
+      bottom: -12mm; right: -6mm;
+      width: 48mm; height: 48mm;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.05);
+    }
+    .cta-heading {
+      font-family: var(--font-h);
+      font-size: 11pt;
+      color: var(--white);
+      letter-spacing: 0.05em;
+      margin-bottom: 2mm;
+      position: relative;
+      z-index: 1;
+    }
+    .cta-sub {
+      font-size: 7pt;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 3.5mm;
+      position: relative;
+      z-index: 1;
+    }
+    .cta-wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.5mm;
+      background: var(--wa-green);
+      color: var(--white);
+      font-family: var(--font-h);
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 2.5mm 8mm;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      position: relative;
+      z-index: 1;
+    }
+    .cta-wa-btn svg { width: 4mm; height: 4mm; fill: white; flex-shrink: 0; }
+
+    /* ====================================================
+       LEGAL FOOTER STRIP
+       ==================================================== */
+    .pam-legal {
+      background: var(--charcoal);
+      padding: 2.5mm 12mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4mm;
+    }
+    .pam-legal p {
+      font-size: 5pt;
+      color: rgba(250,247,242,0.45);
+      line-height: 1.5;
+    }
+    .pam-legal .fssai-tag {
+      font-size: 5pt;
+      color: rgba(250,247,242,0.35);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* ====================================================
+       QR CODE PLACEHOLDER
+       ==================================================== */
+    .qr-placeholder {
+      width: 14mm;
+      height: 14mm;
+      border: 1.5px solid rgba(197,154,69,0.5);
+      border-radius: 2mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: rgba(255,255,255,0.08);
+    }
+    .qr-placeholder svg {
+      width: 10mm;
+      height: 10mm;
+      opacity: 0.4;
+    }
+    .qr-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1mm;
+    }
+    .qr-label {
+      font-size: 5pt;
+      color: rgba(250,247,242,0.5);
+      text-align: center;
+    }
+
+    /* ====================================================
+       PRINT STYLESHEET
+       ==================================================== */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 0;
+      }
+
+      body {
+        background: white;
+        padding: 0;
+        margin: 0;
+        display: block;
+      }
+
+      .screen-controls,
+      .screen-hint {
+        display: none !important;
+      }
+
+      .pamphlet {
+        width: 210mm;
+        min-height: 297mm;
+        box-shadow: none;
+        page-break-after: avoid;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Screen-Only Controls -->
+  <div class="screen-controls">
+    <button class="btn-print btn-print-primary" onclick="window.print()">🖨️ Print / Save as PDF</button>
+    <a href="index.html" class="btn-print btn-print-secondary">← Back to Website</a>
+  </div>
+  <p class="screen-hint">For best results: Print &rarr; Save as PDF | Paper size: A4 | Margins: None | Background graphics: ON</p>
+
+  <!-- =====================================================
+       THE PAMPHLET
+       ===================================================== -->
+  <article class="pamphlet" role="main" aria-label="SHYAM A2Gir Cow's Milk Promotional Pamphlet">
+
+    <!-- ① HEADER -->
+    <header class="pam-header">
+      <div class="logo-wrap">
+        <!-- Inline logo SVG so it inverts correctly without needing the filter -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 80" width="250" height="52" fill="none" aria-label="SHYAM A2Gir Cow's Milk Logo">
+          <g transform="translate(10, 8)">
+            <circle cx="32" cy="32" r="30" fill="rgba(250,247,242,0.15)" stroke="#C59A45" stroke-width="1.8"/>
+            <circle cx="32" cy="32" r="27" fill="none" stroke="rgba(229,221,211,0.4)" stroke-width="1" stroke-dasharray="3,2"/>
+            <path d="M22 28 C22 20 42 20 42 28 C45 34 46 44 42 48 C38 52 26 52 22 48 C18 44 19 34 22 28 Z" fill="#C27045"/>
+            <ellipse cx="32" cy="26" rx="10" ry="3" fill="#E4BC6C" stroke="#C59A45" stroke-width="1"/>
+            <path d="M24 26 C26 23 38 23 40 26 C38 28 26 28 24 26 Z" fill="rgba(255,255,255,0.8)"/>
+            <path d="M22 28 Q32 31 42 28" stroke="#E9C46A" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+            <path d="M32 6 L32 10 M48 16 L45 19 M56 32 L52 32 M48 48 L45 45 M16 16 L19 19 M8 32 L12 32 M16 48 L19 45" stroke="#C59A45" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+            <path d="M32 17 C34 13 38 14 36 18 C34 19 32 18 32 17 Z" fill="#EEF4F1"/>
+          </g>
+          <text x="82" y="36" font-family="'Cinzel', Georgia, serif" font-size="13" font-weight="700" fill="#C59A45" letter-spacing="1.5">SHYAM</text>
+          <text x="82" y="56" font-family="'Cinzel', Georgia, serif" font-size="19" font-weight="800" fill="#FAF7F2" letter-spacing="0.5">A2<tspan fill="#E4BC6C">GIR</tspan> COW MILK</text>
+          <text x="82" y="70" font-family="'Marcellus', Georgia, serif" font-size="7.5" font-weight="600" fill="#C59A45" letter-spacing="2">TRADITIONAL INDIAN DAIRY</text>
+        </svg>
+      </div>
+      <div class="header-tagline-col">
+        <div class="tagline-main">SHYAM<br><span class="tagline-sub">A2Gir Cow's Milk</span></div>
+        <div class="tagline-dots">Fresh • Natural • Farm to Home</div>
+      </div>
+    </header>
+
+    <!-- ② HERO -->
+    <section class="pam-hero">
+      <div class="hero-text">
+        <div class="eyebrow">Pure Desi Gir Cow Dairy</div>
+        <h1>PURE<br><span>A2 GIR</span><br>COW MILK</h1>
+        <div class="hero-sub">Fresh &bull; Natural &bull; Farm to Home</div>
+        <p class="hero-desc">
+          Whole milk sourced exclusively from indigenous Desi Gir cows — a heritage breed known
+          for its natural vitality. Clean, full-flavoured, and free of artificial additives.
+          Every bottle carries the wholesome goodness of traditional Indian dairy.
+        </p>
+      </div>
+      <div class="hero-image-col">
+        <img src="assets/images/products/a2-milk-bottle.svg" alt="Fresh A2 Gir Cow Milk in glass bottle">
+      </div>
+    </section>
+
+    <!-- Gold ornamental divider -->
+    <div class="pam-divider" style="padding: 2mm 12mm;">
+      <svg viewBox="0 0 24 24"><path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9Z"/></svg>
+    </div>
+
+    <!-- ③ FARM & COW BAND -->
+    <section class="pam-farm-band">
+      <div class="farm-band-inner">
+        <div class="farm-band-image">
+          <img src="assets/images/heritage/gir-cows-pasture.svg" alt="Indigenous Desi Gir Cow in open pasture">
+        </div>
+        <div class="farm-band-text">
+          <h3>About the Indigenous Desi Gir Cow</h3>
+          <p>
+            The Gir cow is one of India's most celebrated indigenous breeds, originally from the Gir forest
+            region of Gujarat. Recognised by its distinctive hump, pendulous ears, and calm temperament,
+            the Gir cow is reared with natural feed and attentive care. Our A2 milk is sourced directly
+            from these cows and collected fresh for each delivery batch.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gold divider -->
+    <div class="pam-divider" style="padding: 2mm 12mm;">
+      <svg viewBox="0 0 24 24"><path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9Z"/></svg>
+    </div>
+
+    <!-- ④ PRODUCT FEATURES -->
+    <section class="pam-features">
+      <h2 class="features-heading">Why Choose SHYAM A2Gir Cow's Milk?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="f-icon">🐄</span>
+          <span class="f-title">Indigenous Gir Breed</span>
+          <p class="f-desc">Sourced only from purebred Desi Gir cows — a time-honoured heritage breed.</p>
+        </div>
+        <div class="feature-card">
+          <span class="f-icon">🌿</span>
+          <span class="f-title">Natural Feed</span>
+          <p class="f-desc">Cows are raised with natural grazing and clean, wholesome feed.</p>
+        </div>
+        <div class="feature-card">
+          <span class="f-icon">🥛</span>
+          <span class="f-title">Whole & Fresh</span>
+          <p class="f-desc">Full-cream whole milk, naturally rich with a clean traditional taste.</p>
+        </div>
+        <div class="feature-card">
+          <span class="f-icon">✅</span>
+          <span class="f-title">No Artificial Additives</span>
+          <p class="f-desc">No added preservatives, artificial flavours, or reconstituted powder.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑤ PRICING & PACKS -->
+    <section class="pam-pricing">
+      <h2 class="features-heading" style="margin-bottom: 3.5mm; color: var(--forest); font-family: var(--font-h); font-size: 10pt; text-align: center; letter-spacing: 0.05em;">Packs &amp; Pricing</h2>
+      <div class="pricing-inner">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3mm;">
+          <div class="pricing-box">
+            <span class="pack-label">Half Litre</span>
+            <div class="pack-size">500 ml</div>
+            <div class="pack-price">₹75</div>
+            <p class="pack-note">Fresh whole milk.<br>Contact us to confirm availability.</p>
+          </div>
+          <div class="pricing-box">
+            <span class="pack-label">One Litre</span>
+            <div class="pack-size">1 Ltr</div>
+            <div class="pack-price">₹150</div>
+            <p class="pack-note">Best value per litre.<br>Contact us to confirm availability.</p>
+          </div>
+        </div>
+        <div class="pricing-info">
+          <h4>Ordering Information</h4>
+          <ul>
+            <li>Orders are accepted subject to product availability.</li>
+            <li>Please contact us through WhatsApp to confirm availability, quantity, price and order details before purchase.</li>
+            <li>Keep refrigerated after receiving. Follow the storage instructions provided with the product.</li>
+            <li>Batches are prepared fresh — advance notice is recommended to secure your order.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑥ HOW TO ORDER -->
+    <section class="pam-order">
+      <h2 class="order-heading">How To Place Your Order</h2>
+      <div class="order-steps">
+        <div class="order-step">
+          <div class="step-num">1</div>
+          <div class="step-title">WhatsApp Us</div>
+          <p class="step-desc">Send a WhatsApp message to <strong>7892002267</strong> or <strong>9886857845</strong> with your name, location and quantity needed.</p>
+        </div>
+        <div class="order-step">
+          <div class="step-num">2</div>
+          <div class="step-title">Confirm Availability</div>
+          <p class="step-desc">Our team will confirm current stock availability, batch date, pricing, and delivery/pickup details.</p>
+        </div>
+        <div class="order-step">
+          <div class="step-num">3</div>
+          <div class="step-title">Receive Fresh Milk</div>
+          <p class="step-desc">Collect or receive your fresh batch of A2 Gir Cow Milk and refrigerate immediately upon receipt.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑦ CONTACT & SERVICE AREA -->
+    <section class="pam-contact">
+      <div class="contact-grid">
+        <div class="contact-col">
+          <h5>📞 Contact Us</h5>
+          <p class="big-num">7892002267</p>
+          <p class="big-num">9886857845</p>
+          <div class="wa-pill">
+            <svg viewBox="0 0 24 24" width="8" height="8" fill="white"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.699c.971.53 1.77.813 2.796.814 3.18 0 5.767-2.587 5.768-5.766.001-3.182-2.585-5.77-5.768-5.77zm3.393 8.243c-.144.405-.837.774-1.17.824-.312.045-.698.075-2.031-.479-1.583-.659-2.588-2.277-2.668-2.383-.078-.106-.648-.863-.648-1.646 0-.782.408-1.168.552-1.327.144-.159.313-.198.417-.198.106 0 .211.002.302.007.098.005.23-.037.36.275.135.324.462 1.127.502 1.209.041.082.068.178.014.286-.055.107-.082.174-.163.268-.082.095-.172.212-.246.285-.082.08-.168.167-.072.331.096.164.428.705.918 1.141.63.561 1.161.734 1.325.816.164.081.26.068.356-.041.096-.109.41-.477.52-.641.109-.163.219-.136.368-.081.15.054.95.448 1.114.53.163.081.272.122.313.19.04.068.04.394-.104.799z"/></svg>
+            WhatsApp Orders
+          </div>
+        </div>
+        <div class="contact-col">
+          <h5>📍 Location &amp; Email</h5>
+          <p>ISRO Layout,<br>Bengaluru, Karnataka</p>
+          <p style="margin-top: 2mm;">
+            <a href="mailto:support@A2GirCowCurd.in" style="color: var(--gold-light);">support@A2GirCowCurd.in</a>
+          </p>
+        </div>
+        <div class="contact-col">
+          <h5>🚗 Service Cities</h5>
+          <div>
+            <span class="area-chip">Vijaynagar</span>
+            <span class="area-chip">8th Mile Peenya</span>
+            <span class="area-chip">Dasarahalli</span>
+          </div>
+          <p style="font-size: 6pt; color: rgba(250,247,242,0.55); margin-top: 3mm;">
+            More areas arriving soon. Contact us to check availability in your locality.
+          </p>
+          <div class="qr-wrap" style="margin-top: 3mm;">
+            <div class="qr-placeholder" title="Scan QR to WhatsApp order">
+              <!-- QR code placeholder icon -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="rgba(197,154,69,0.7)" stroke-width="1.5">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                <rect x="5" y="5" width="3" height="3" rx="0.3" fill="rgba(197,154,69,0.5)" stroke="none"/>
+                <rect x="16" y="5" width="3" height="3" rx="0.3" fill="rgba(197,154,69,0.5)" stroke="none"/>
+                <rect x="5" y="16" width="3" height="3" rx="0.3" fill="rgba(197,154,69,0.5)" stroke="none"/>
+                <path d="M14 14h2v2h-2zM18 14h3v1h-3zM14 18h3v3h-3zM19 17h2v4h-2z" fill="rgba(197,154,69,0.5)" stroke="none"/>
+              </svg>
+            </div>
+            <span class="qr-label">Scan to<br>WhatsApp Order</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑧ CTA BAND -->
+    <section class="pam-cta">
+      <div class="cta-heading">ORDER YOUR FRESH A2 GIR COW MILK TODAY</div>
+      <p class="cta-sub">Pure &bull; Authentic &bull; From Indigenous Desi Gir Cows &bull; Bengaluru</p>
+      <div class="cta-wa-btn">
+        <svg viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.699c.971.53 1.77.813 2.796.814 3.18 0 5.767-2.587 5.768-5.766.001-3.182-2.585-5.77-5.768-5.77zm3.393 8.243c-.144.405-.837.774-1.17.824-.312.045-.698.075-2.031-.479-1.583-.659-2.588-2.277-2.668-2.383-.078-.106-.648-.863-.648-1.646 0-.782.408-1.168.552-1.327.144-.159.313-.198.417-.198.106 0 .211.002.302.007.098.005.23-.037.36.275.135.324.462 1.127.502 1.209.041.082.068.178.014.286-.055.107-.082.174-.163.268-.082.095-.172.212-.246.285-.082.08-.168.167-.072.331.096.164.428.705.918 1.141.63.561 1.161.734 1.325.816.164.081.26.068.356-.041.096-.109.41-.477.52-.641.109-.163.219-.136.368-.081.15.054.95.448 1.114.53.163.081.272.122.313.19.04.068.04.394-.104.799z"/></svg>
+        WhatsApp: 7892002267 / 9886857845
+      </div>
+    </section>
+
+    <!-- ⑨ LEGAL STRIP -->
+    <footer class="pam-legal" role="contentinfo">
+      <p>
+        &copy; 2026 SHYAM A2Gir Cow's Milk &mdash; Traditional Indian Dairy, Bengaluru, Karnataka.<br>
+        All product images are for representation only. Availability is subject to stock. Contact us to confirm before ordering.
+      </p>
+      <!-- Business Placeholder: FSSAI Number -->
+      <div class="fssai-tag">
+        FSSAI Reg: [FSSAI NUMBER TO BE UPDATED]<br>
+        support@A2GirCowCurd.in
+      </div>
+    </footer>
+
+  </article>
+
+</body>
+</html>
+

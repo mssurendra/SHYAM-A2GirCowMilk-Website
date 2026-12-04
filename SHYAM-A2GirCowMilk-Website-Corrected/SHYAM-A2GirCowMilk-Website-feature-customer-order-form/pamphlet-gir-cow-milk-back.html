@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHYAM A2Gir Cow's Milk — Back Side | Banashankari &amp; ISRO Layout Bengaluru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest:#0D2B1D; --forest-dark:#071510; --forest-light:#1A4A30; --forest-mid:#153D27; --forest-tint:#E8F5EE;
+      --gold:#C59A45; --gold-light:#F0CC72; --gold-dark:#9A752B; --gold-tint:#FDF8ED; --gold-pale:#FBF3DC;
+      --saffron:#E8831A; --saffron-light:#F5A84B; --terra:#9B3D15; --terra-light:#C05528; --terra-tint:#FBF0EB;
+      --cream:#FFFDF8; --cream-mid:#F7F0E4; --cream-dark:#EDE3D0; --white:#FFFFFF;
+      --charcoal:#1A1F1C; --muted:#4D5C54; --border:#D8CCBA; --border-gold:rgba(197,154,69,0.45);
+      --wa-green:#25D366; --wa-dark:#1DAA54;
+      --font-h:'Cinzel',Georgia,serif; --font-sub:'Marcellus',Georgia,serif; --font-body:'Plus Jakarta Sans',sans-serif;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:var(--font-body);background:linear-gradient(135deg,#1a2f22 0%,#2d4a35 50%,#1a2f22 100%);display:flex;flex-direction:column;align-items:center;padding:1.5rem 1rem 3rem;gap:1rem;color:var(--charcoal);-webkit-font-smoothing:antialiased;}
+    .screen-toolbar{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;justify-content:center;background:rgba(255,255,255,.97);padding:.75rem 1.5rem;border-radius:50px;box-shadow:0 12px 30px rgba(0,0,0,.3);}
+    .btn-action{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--font-body);font-size:.9rem;font-weight:700;padding:.6rem 1.4rem;border-radius:50px;cursor:pointer;text-decoration:none;border:none;transition:all .2s ease;}
+    .btn-print{background:var(--forest);color:var(--cream);}
+    .btn-wa{background:var(--wa-green);color:#fff;}
+    .screen-note{font-size:.8rem;color:rgba(255,255,255,.6);text-align:center;}
+    .pamphlet-page{width:210mm;min-height:297mm;height:297mm;max-height:297mm;background:var(--cream);position:relative;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5),0 0 0 1px rgba(197,154,69,.3);display:flex;flex-direction:column;}
+    .pamphlet-page::before{content:'';position:absolute;inset:2mm;border:.6mm solid rgba(197,154,69,.35);pointer-events:none;z-index:100;}
+
+    /* HEADER */
+    .p-header{background:linear-gradient(135deg,#051009 0%,#0D2B1D 40%,#153D27 75%,#0D2B1D 100%);padding:4mm 9mm 3.5mm;position:relative;flex-shrink:0;overflow:hidden;}
+    .p-header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2.5px;background:linear-gradient(90deg,transparent 0%,var(--gold) 20%,var(--gold-light) 50%,var(--gold) 80%,transparent 100%);}
+    .p-header::before{content:'';position:absolute;top:-10mm;right:-5mm;width:45mm;height:45mm;border-radius:50%;background:radial-gradient(circle,rgba(232,131,26,.2) 0%,rgba(197,154,69,.1) 40%,transparent 70%);pointer-events:none;}
+    .header-content{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2;}
+    .brand-identity{display:flex;align-items:center;gap:3.5mm;}
+    .brand-logo-badge{width:14mm;height:14mm;min-width:14mm;border-radius:50%;background:transparent;display:flex;align-items:center;justify-content:center;padding:0;overflow:hidden;box-shadow:0 0 0 1.5px var(--gold),0 0 8px rgba(197,154,69,.4);}
+    .brand-text-col h1{font-family:var(--font-h);font-size:15pt;font-weight:900;color:var(--white);letter-spacing:.07em;line-height:1.05;text-shadow:0 1px 4px rgba(0,0,0,.4);}
+    .brand-text-col h1 span{color:var(--gold-light);}
+    .brand-text-col h1 .brand-shyam{display:block;font-size:18pt;font-weight:900;color:var(--gold-light);letter-spacing:.18em;line-height:0.95;margin-bottom:0.8mm;}
+    .brand-text-col h1 .brand-sub-name{display:block;font-size:10pt;font-weight:700;color:var(--white);letter-spacing:.05em;line-height:1.05;}
+    .brand-text-col p{font-family:var(--font-sub);font-size:6.5pt;color:rgba(240,204,114,.88);letter-spacing:.2em;text-transform:uppercase;margin-top:1mm;}
+    .back-badge{display:inline-flex;align-items:center;gap:1.5mm;background:linear-gradient(135deg,rgba(197,154,69,.3) 0%,rgba(232,131,26,.2) 100%);border:1.2px solid var(--gold);border-radius:50px;padding:1.2mm 3.5mm;color:var(--gold-light);font-family:var(--font-h);font-size:7pt;font-weight:700;letter-spacing:.1em;box-shadow:0 2px 8px rgba(197,154,69,.2);}
+
+    /* A2 vs A1 */
+    .p-compare{padding:2.5mm 9mm 2mm;background:linear-gradient(180deg,#FFFDF8 0%,#F7F0E4 100%);position:relative;}
+    .p-compare::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background-image:radial-gradient(circle,rgba(197,154,69,.06) 1px,transparent 1px);background-size:6mm 6mm;pointer-events:none;}
+    .header-aol-badge{background:#FFFFFF;padding:1.2mm 3.5mm;border-radius:4px;border:1.2px solid var(--gold);box-shadow:0 2px 8px rgba(0,0,0,.25),0 0 6px rgba(197,154,69,.35);display:flex;align-items:center;justify-content:center;}
+    .header-aol-badge img{height:7.5mm;width:auto;display:block;object-fit:contain;}
+    .section-head-wrap{display:flex;align-items:center;justify-content:space-between;margin-bottom:2mm;padding:0 1mm;}
+    .head-aol-icon{height:6.5mm;width:auto;object-fit:contain;flex-shrink:0;}
+    .section-head{text-align:center;margin-bottom:2mm;position:relative;}
+    .section-head h2{font-family:var(--font-h);font-size:9pt;font-weight:800;color:var(--forest);letter-spacing:.1em;text-transform:uppercase;}
+    .section-head h2::after{content:'';display:block;width:50%;height:1.5px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:.8mm auto 0;}
+    .section-head p{font-size:6pt;color:var(--muted);margin-top:.5mm;}
+    .compare-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:2mm;align-items:start;position:relative;}
+    .compare-col{background:var(--white);border-radius:5px;border:1.5px solid var(--border-gold);overflow:hidden;box-shadow:0 2px 8px rgba(13,43,29,.06);}
+    .compare-col-head{padding:1.5mm 3mm;font-family:var(--font-h);font-size:7pt;font-weight:800;text-align:center;letter-spacing:.08em;}
+    .compare-col-head.a2{background:linear-gradient(135deg,var(--forest) 0%,var(--forest-mid) 100%);color:var(--gold-light);}
+    .compare-col-head.a1{background:linear-gradient(135deg,#5a5a5a 0%,#3a3a3a 100%);color:rgba(255,255,255,.8);}
+    .compare-list{padding:1.5mm 2.5mm;list-style:none;}
+    .compare-list li{font-size:5.8pt;color:var(--charcoal);line-height:1.35;padding:.6mm 0;border-bottom:1px solid rgba(197,154,69,.12);display:flex;align-items:flex-start;gap:1.5mm;}
+    .compare-list li:last-child{border-bottom:none;}
+    .compare-list li .ci{font-size:6.5pt;flex-shrink:0;margin-top:.2mm;}
+    .compare-list li.pos .ci{color:#16A34A;}
+    .compare-list li.neg .ci{color:#DC2626;}
+    .compare-vs{display:flex;align-items:center;justify-content:center;width:7mm;}
+    .vs-circle{width:7mm;height:7mm;border-radius:50%;background:linear-gradient(135deg,var(--saffron) 0%,var(--terra) 100%);display:flex;align-items:center;justify-content:center;font-family:var(--font-h);font-size:6pt;font-weight:800;color:var(--white);box-shadow:0 2px 6px rgba(155,61,21,.4);flex-shrink:0;}
+
+    /* BREED STORY */
+    .p-breed{padding:2mm 9mm;background:linear-gradient(135deg,#0D2B1D 0%,#153D27 50%,#0D2B1D 100%);display:grid;grid-template-columns:1fr 42mm;gap:3mm;align-items:center;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);position:relative;}
+    .p-breed::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,rgba(197,154,69,.05) 1px,transparent 1px);background-size:5mm 5mm;pointer-events:none;}
+    .breed-text{position:relative;}
+    .breed-text h3{font-family:var(--font-h);font-size:8.5pt;font-weight:800;color:var(--gold-light);letter-spacing:.06em;margin-bottom:1.5mm;}
+    .breed-text p{font-size:6pt;color:rgba(250,247,242,.85);line-height:1.55;margin-bottom:1.5mm;}
+    .breed-tags{display:flex;flex-wrap:wrap;gap:1mm;margin-top:1mm;}
+    .breed-tag{background:rgba(197,154,69,.2);border:1px solid rgba(197,154,69,.4);color:var(--gold-light);font-size:5.2pt;font-weight:700;padding:.5mm 2mm;border-radius:50px;letter-spacing:.06em;}
+    .breed-photo{border-radius:6px;overflow:hidden;border:2px solid var(--gold);box-shadow:0 6px 16px rgba(0,0,0,.4);height:36mm;position:relative;}
+    .breed-photo img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;}
+    .breed-photo-tag{position:absolute;bottom:1.5mm;left:1.5mm;right:1.5mm;background:linear-gradient(135deg,rgba(7,21,16,.95),rgba(13,43,29,.9));color:var(--gold-light);font-size:4.8pt;font-family:var(--font-h);font-weight:700;padding:.6mm 1.5mm;border-radius:2px;text-align:center;letter-spacing:.06em;}
+
+    /* ORNAMENT */
+    .ornament-bar{display:flex;align-items:center;justify-content:center;gap:3mm;padding:.5mm 9mm;background:linear-gradient(90deg,var(--cream) 0%,var(--gold-pale) 50%,var(--cream) 100%);}
+    .ornament-line{flex:1;height:1px;background:linear-gradient(90deg,transparent 0%,var(--gold) 50%,transparent 100%);}
+    .ornament-diamond{width:3.5mm;height:3.5mm;transform:rotate(45deg);border:1.2px solid var(--gold);background:var(--gold-tint);box-shadow:0 0 4px rgba(197,154,69,.3);}
+
+    /* FARM PRACTICES */
+    .p-practices{padding:1.5mm 9mm;background:linear-gradient(180deg,#FFFDF8 0%,#FDF8ED 100%);}
+    .practices-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin-top:1.5mm;}
+    .practice-card{background:var(--white);border:1px solid var(--border);border-top:3px solid var(--gold);border-radius:5px;padding:2mm 1.8mm;box-shadow:0 2px 6px rgba(13,43,29,.05);}
+    .practice-card:nth-child(2){border-top-color:var(--saffron);}
+    .practice-card:nth-child(3){border-top-color:#16A34A;}
+    .practice-card:nth-child(4){border-top-color:var(--gold-light);}
+    .practice-icon{font-size:11pt;margin-bottom:1mm;}
+    .practice-title{font-family:var(--font-h);font-size:6pt;font-weight:800;color:var(--forest);line-height:1.2;margin-bottom:.8mm;}
+    .practice-desc{font-size:5.4pt;color:var(--muted);line-height:1.4;}
+
+    /* TESTIMONIALS */
+    .p-testimonials{padding:1.5mm 9mm;background:linear-gradient(90deg,var(--gold-pale) 0%,#FFFDF8 50%,var(--gold-pale) 100%);border-top:1.5px solid var(--border-gold);border-bottom:1.5px solid var(--border-gold);}
+    .testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm;margin-top:1.5mm;}
+    .testimonial-card{background:var(--white);border:1px solid var(--border-gold);border-radius:6px;padding:2mm 2.5mm;box-shadow:0 2px 8px rgba(197,154,69,.1);position:relative;}
+    .testimonial-card::before{content:'\201C';font-family:Georgia,serif;font-size:18pt;font-weight:900;color:rgba(197,154,69,.25);position:absolute;top:.5mm;left:1.5mm;line-height:1;}
+    .testimonial-text{font-size:5.8pt;color:var(--charcoal);line-height:1.5;font-style:italic;margin-bottom:1.5mm;padding-top:2mm;}
+    .testimonial-author{font-family:var(--font-h);font-size:5.5pt;font-weight:700;color:var(--forest);letter-spacing:.06em;}
+    .testimonial-loc{font-size:5pt;color:var(--muted);margin-top:.3mm;}
+    .stars{color:#F59E0B;font-size:7pt;margin-bottom:.5mm;}
+
+    /* DELIVERY */
+    .p-delivery{padding:1.5mm 9mm;background:linear-gradient(135deg,#0D2B1D 0%,#153D27 60%,#0D2B1D 100%);border-top:2px solid var(--gold);}
+    .delivery-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:1.5mm;align-items:start;position:relative;}
+    .delivery-step{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;}
+    .step-circle{width:9mm;height:9mm;border-radius:50%;background:linear-gradient(135deg,var(--gold) 0%,var(--saffron) 100%);display:flex;align-items:center;justify-content:center;font-size:9pt;margin-bottom:1.2mm;box-shadow:0 3px 8px rgba(197,154,69,.4);flex-shrink:0;}
+    .step-arrow{position:absolute;top:4.5mm;right:-3mm;color:rgba(197,154,69,.5);font-size:7pt;z-index:1;}
+    .delivery-step:last-child .step-arrow{display:none;}
+    .step-title{font-family:var(--font-h);font-size:5.2pt;font-weight:800;color:var(--gold-light);letter-spacing:.05em;margin-bottom:.4mm;}
+    .step-desc{font-size:5pt;color:rgba(250,247,242,.75);line-height:1.3;}
+
+    /* ORDER BANNER */
+    .p-order-banner{padding:2mm 9mm;background:linear-gradient(135deg,#7A3515 0%,var(--terra-light) 40%,#C05528 70%,#A34E26 100%);display:grid;grid-template-columns:1fr auto;gap:4mm;align-items:center;position:relative;flex-shrink:0;}
+    .p-order-banner::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold-light),var(--gold),transparent);}
+    .order-left h3{font-family:var(--font-h);font-size:9pt;font-weight:900;color:var(--gold-light);letter-spacing:.06em;margin-bottom:1mm;}
+    .order-left p{font-size:6pt;color:rgba(255,255,255,.9);line-height:1.5;margin-bottom:1.5mm;}
+    .sub-perks{display:flex;flex-wrap:wrap;gap:1mm;}
+    .sub-perk{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:var(--white);font-size:5.4pt;font-weight:700;padding:.6mm 2mm;border-radius:50px;display:inline-flex;align-items:center;gap:.8mm;}
+    .order-right{text-align:center;}
+    .qr-frame{background:var(--white);padding:2mm;border-radius:4px;border:2px solid var(--gold-light);display:inline-block;box-shadow:0 4px 12px rgba(0,0,0,.25);}
+    .qr-frame img{display:block;width:22mm;height:22mm;}
+    .qr-label{font-family:var(--font-h);font-size:5pt;font-weight:700;color:rgba(255,255,255,.9);letter-spacing:.08em;text-transform:uppercase;margin-top:1mm;}
+
+    /* CONTACT FOOTER */
+    .p-contact-footer{background:linear-gradient(135deg,#051009 0%,#0D2B1D 50%,#071510 100%);padding:2mm 9mm;color:var(--cream);position:relative;flex-shrink:0;}
+    .p-contact-footer::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),var(--gold-light),var(--gold),transparent);}
+    .contact-grid{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:3mm;align-items:center;}
+    .phone-block{border-right:1px solid rgba(197,154,69,.3);padding-right:2.5mm;}
+    .contact-label{font-family:var(--font-h);font-size:5.5pt;color:var(--gold-light);letter-spacing:.14em;text-transform:uppercase;margin-bottom:1mm;}
+    .phone-numbers{display:flex;flex-direction:column;gap:.5mm;}
+    .phone-link{font-family:var(--font-sub);font-size:10pt;font-weight:800;color:var(--white);text-decoration:none;letter-spacing:.04em;display:inline-flex;align-items:center;gap:1.5mm;}
+    .phone-sub{font-size:5.5pt;color:rgba(240,204,114,.8);margin-top:.8mm;}
+    .address-block{padding-right:1.5mm;}
+    .address-text{font-size:5.8pt;line-height:1.5;color:rgba(255,255,255,.88);}
+    .address-text strong{color:var(--white);}
+    .web-block{text-align:right;}
+    .web-link{font-family:var(--font-h);font-size:6.5pt;font-weight:700;color:var(--gold-light);text-decoration:none;letter-spacing:.06em;display:block;margin-bottom:.8mm;}
+    .social-tag{font-size:5.5pt;color:rgba(255,255,255,.7);}
+    .social-handle{color:var(--gold-light);font-weight:700;}
+
+    /* LEGAL */
+    .p-legal-bar{background:linear-gradient(90deg,#02070400,#030D07,#02070400);padding:1.2mm 9mm;display:flex;justify-content:space-between;align-items:center;font-size:4.8pt;color:rgba(197,154,69,.55);border-top:1px solid rgba(197,154,69,.2);flex-shrink:0;}
+    .p-legal-bar a{color:var(--gold);text-decoration:none;}
+
+    @media print {
+      @page{size:A4 portrait;margin:0;}
+      body{background:transparent;padding:0;margin:0;display:block;}
+      .screen-toolbar,.screen-note{display:none !important;}
+      .pamphlet-page{width:210mm;height:297mm;min-height:297mm;max-height:297mm;box-shadow:none;page-break-after:avoid;page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact;color-adjust:exact;}
+    }
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <button class="btn-action btn-print" onclick="window.print()">🖨️ Print / Save as PDF (Back Side)</button>
+    <a href="https://wa.me/917892002267?text=Hello%2C%20I%20would%20like%20to%20order%20Fresh%20A2%20Gir%20Cow%20Milk" class="btn-action btn-wa" target="_blank" rel="noopener">💬 WhatsApp 7892002267</a>
+    <a href="tel:7892002267" class="btn-action" style="background:#E2E8F0;color:#1A202C;">📞 Call 7892002267 / 9886857845</a>
+  </div>
+  <p class="screen-note">A4 Back Side • Print dialog: Paper Size A4 | Margins None | Background Graphics Enabled</p>
+
+  <article class="pamphlet-page" role="document" aria-label="SHYAM A2Gir Cow's Milk Pamphlet — Back Side">
+
+    <!-- HEADER -->
+    <header class="p-header">
+      <div class="header-content">
+        <div class="brand-identity">
+          <div class="brand-logo-badge">
+            <img src="assets/images/logo/gir-matka-badge.png" alt="A2 Gir Matka Curd Logo Badge" style="width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;">
+          </div>
+          <div class="brand-text-col">
+            <h1><span class="brand-shyam">SHYAM</span><span class="brand-sub-name">A2Gir Cow's Milk</span></h1>
+            <p>Pure Desi Gir Cow Milk</p>
+          </div>
+        </div>
+        <div class="header-aol-badge">
+        <img src="assets/images/logo/art-of-living-logo-hd.png" alt="The Art of Living">
+      </div>
+      <div class="back-badge">📖 KNOW YOUR MILK</div>
+      </div>
+    </header>
+
+    <!-- A2 vs A1 -->
+    <section class="p-compare">
+      <div class="section-head-wrap">
+        <img src="assets/images/logo/art-of-living-logo-hd.png" alt="The Art of Living" class="head-aol-icon">
+        <div class="section-head" style="margin-bottom:0;">
+          <h2>Why A2 Gir Cow Milk? — The Science</h2>
+          <p>Not all milk is equal. The beta-casein protein type makes a significant difference to your health.</p>
+        </div>
+        <img src="assets/images/logo/art-of-living-logo-hd.png" alt="The Art of Living" class="head-aol-icon">
+      </div>
+      <div class="compare-grid">
+        <div class="compare-col">
+          <div class="compare-col-head a2">✅ A2 Milk — Desi Gir Cow</div>
+          <ul class="compare-list">
+            <li class="pos"><span class="ci">✓</span> Contains A2 beta-casein — easily absorbed by the body</li>
+            <li class="pos"><span class="ci">✓</span> Gentle on digestion — no bloating, no gut inflammation</li>
+            <li class="pos"><span class="ci">✓</span> Rich in Omega-3, CLA and antioxidants naturally</li>
+            <li class="pos"><span class="ci">✓</span> Boosts immunity with natural vitamins A, D, B12</li>
+            <li class="pos"><span class="ci">✓</span> Ideal for lactose-sensitive individuals</li>
+            <li class="pos"><span class="ci">✓</span> Supports brain development in children</li>
+            <li class="pos"><span class="ci">✓</span> Rich in calcium — strengthens bones and teeth</li>
+          </ul>
+        </div>
+        <div class="compare-vs"><div class="vs-circle">VS</div></div>
+        <div class="compare-col">
+          <div class="compare-col-head a1">⚠️ A1 Milk — Hybrid Breeds</div>
+          <ul class="compare-list">
+            <li class="neg"><span class="ci">✗</span> Contains A1 beta-casein — produces BCM-7 peptide</li>
+            <li class="neg"><span class="ci">✗</span> BCM-7 linked to digestive discomfort and bloating</li>
+            <li class="neg"><span class="ci">✗</span> Lower natural fat and antioxidant content</li>
+            <li class="neg"><span class="ci">✗</span> Often from cross-bred Holstein/Jersey cows</li>
+            <li class="neg"><span class="ci">✗</span> May trigger inflammation in sensitive individuals</li>
+            <li class="neg"><span class="ci">✗</span> Frequently processed with preservatives</li>
+            <li class="neg"><span class="ci">✗</span> Less nutrient-dense in natural form</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament-bar">
+      <div class="ornament-line"></div><div class="ornament-diamond"></div>
+      <div class="ornament-line"></div><div class="ornament-diamond"></div>
+      <div class="ornament-line"></div>
+    </div>
+
+    <!-- GIR BREED STORY -->
+    <section class="p-breed">
+      <div class="breed-text">
+        <h3>🐄 The Legendary Desi Gir Cow — Gujarat's Gift to India</h3>
+        <p>Originating from the <strong style="color:var(--gold-light);">Gir Forest of Gujarat</strong>, the indigenous Desi Gir cow (<em>Bos indicus</em>) is one of India's finest dairy breeds — revered for centuries for producing rich, wholesome milk naturally endowed with A2 beta-casein protein.</p>
+        <p>Easily identified by her <strong style="color:var(--gold-light);">prominent curved horns, large floppy ears, and distinctive hump</strong>, the Gir cow is a symbol of India's Vedic dairy heritage. Her calm temperament and hardiness make her perfectly suited to our warm climate — thriving on natural green fodder and open-air grazing.</p>
+        <div class="breed-tags">
+          <span class="breed-tag">🌿 Indigenous Bos Indicus</span>
+          <span class="breed-tag">🏔️ Gir Forest Origin</span>
+          <span class="breed-tag">🐄 Hump and Curved Horns</span>
+          <span class="breed-tag">🍼 Natural A2 Casein</span>
+          <span class="breed-tag">🌾 Open Pasture Grazed</span>
+          <span class="breed-tag">☀️ Heat Tolerant</span>
+        </div>
+      </div>
+      <div class="breed-photo">
+        <img src="assets/images/sale/gir-cow-portrait.jpg" alt="Purebred Desi Gir Cow — Our Dairy Farm">
+        <div class="breed-photo-tag">Pure Desi Gir Cow</div>
+      </div>
+    </section>
+
+    <!-- FARM PRACTICES -->
+    <section class="p-practices">
+      <div class="section-head-wrap">
+        <img src="assets/images/logo/art-of-living-logo-hd.png" alt="The Art of Living" class="head-aol-icon">
+        <div class="section-head" style="margin-bottom:0;">
+          <h2>Our Farm Practices — Pure &amp; Ethical</h2>
+          <p>Every drop of milk reflects our commitment to quality, compassion and tradition</p>
+        </div>
+        <img src="assets/images/logo/art-of-living-logo-hd.png" alt="The Art of Living" class="head-aol-icon">
+      </div>
+      <div class="practices-grid">
+        <div class="practice-card">
+          <div class="practice-icon">🌿</div>
+          <div class="practice-title">Natural Green Grazing</div>
+          <div class="practice-desc">Open pasture grazing on green fodder, silage, maize and Ayurvedic herbs. No artificial feed or growth supplements.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-icon">🍼</div>
+          <div class="practice-title">Calf Fed First</div>
+          <div class="practice-desc">We follow the ancient tradition — the calf feeds first. Remaining natural milk is then collected with care and compassion.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-icon">🚫</div>
+          <div class="practice-title">Zero Hormones</div>
+          <div class="practice-desc">Absolutely no Oxytocin, hormones, antibiotics or artificial additives. Pure milk, exactly as nature intended.</div>
+        </div>
+        <div class="practice-card">
+          <div class="practice-icon">🧼</div>
+          <div class="practice-title">Hygienic Milking</div>
+          <div class="practice-desc">Hand-milked under hygienic conditions every morning. Chilled within 2 hours and dispatched fresh to your doorstep.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="p-testimonials">
+      <div class="section-head-wrap">
+        <img src="assets/images/logo/art-of-living-logo-hd.png" alt="The Art of Living" class="head-aol-icon">
+        <div class="section-head" style="margin-bottom:0;">
+          <h2>What Our Customers Say</h2>
+          <p>Real experiences from families across Banashankari &amp; ISRO Layout, Bengaluru</p>
+        </div>
+        <img src="assets/images/logo/art-of-living-logo-hd.png" alt="The Art of Living" class="head-aol-icon">
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"My kids refused packaged milk, but they love this! The cream layer on top every morning tells you it's truly fresh and natural. Worth every rupee."</p>
+          <div class="testimonial-author">Priya Ramesh</div>
+          <div class="testimonial-loc">📍 Banashankari 3rd Stage</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"I was lactose-intolerant with regular milk — bloating, discomfort. Switched to A2 Gir milk 3 months ago and the difference is incredible. No issues at all!"</p>
+          <div class="testimonial-author">Suresh Naidu</div>
+          <div class="testimonial-loc">📍 ISRO Layout</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The delivery is always on time before 7 AM. Milk is cold, fresh and tastes exactly like what we used to get from the village. Highly recommended!"</p>
+          <div class="testimonial-author">Kavitha Srinivasan</div>
+          <div class="testimonial-loc">📍 Vijayanagar</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERY PROCESS -->
+    <section class="p-delivery">
+      <div class="section-head" style="position:relative;">
+        <h2 style="color:var(--gold-light);">How It Reaches Your Doorstep</h2>
+        <p style="color:rgba(250,247,242,.7);">From our farm to your home — fresh, cold and pure every morning</p>
+      </div>
+      <div class="delivery-steps">
+        <div class="delivery-step">
+          <div class="step-circle">🐄</div><div class="step-arrow">▶</div>
+          <div class="step-title">Morning Milking</div>
+          <div class="step-desc">Hygienic hand-milking at 4:30 AM daily</div>
+        </div>
+        <div class="delivery-step">
+          <div class="step-circle">❄️</div><div class="step-arrow">▶</div>
+          <div class="step-title">Immediate Chilling</div>
+          <div class="step-desc">Chilled within 2 hours to preserve freshness</div>
+        </div>
+        <div class="delivery-step">
+          <div class="step-circle">📦</div><div class="step-arrow">▶</div>
+          <div class="step-title">Bottled and Sealed</div>
+          <div class="step-desc">Packed in clean tamper-evident bottles</div>
+        </div>
+        <div class="delivery-step">
+          <div class="step-circle">🛵</div><div class="step-arrow">▶</div>
+          <div class="step-title">Dispatch by 5:30 AM</div>
+          <div class="step-desc">Cold-chain delivery across Banashankari</div>
+        </div>
+        <div class="delivery-step">
+          <div class="step-circle">🏠</div>
+          <div class="step-title">At Your Door</div>
+          <div class="step-desc">Delivered 6:00–8:00 AM fresh daily</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDER BANNER + QR -->
+    <section class="p-order-banner">
+      <div class="order-left">
+        <h3>📲 Order Now — WhatsApp or Call</h3>
+        <p>Start your <strong style="color:var(--gold-light);">free trial pack today</strong>. Pre-book your daily morning bottle for Banashankari &amp; ISRO Layout. Subscribe monthly and save up to <strong style="color:var(--gold-light);">₹150/month</strong>.</p>
+        <div class="sub-perks">
+          <span class="sub-perk">✓ No advance payment</span>
+          <span class="sub-perk">✓ Pause anytime</span>
+          <span class="sub-perk">✓ Free first-day trial</span>
+          <span class="sub-perk">✓ Monthly discount</span>
+          <span class="sub-perk">✓ Doorstep by 8 AM</span>
+        </div>
+      </div>
+      <div class="order-right">
+        <div class="qr-frame">
+          <img src="assets/images/sale/milk-whatsapp-qr.png" alt="Scan QR to Order A2 Gir Cow Milk on WhatsApp">
+        </div>
+        <div class="qr-label">📱 Scan to WhatsApp</div>
+      </div>
+    </section>
+
+    <!-- CONTACT FOOTER -->
+    <footer class="p-contact-footer">
+      <div class="contact-grid">
+        <div class="phone-block">
+          <div class="contact-label">📞 Call / WhatsApp</div>
+          <div class="phone-numbers">
+            <a href="tel:7892002267" class="phone-link">📱 78920 02267</a>
+            <a href="tel:9886857845" class="phone-link">📱 98868 57845</a>
+          </div>
+          <div class="phone-sub">Available 6:00 AM – 9:00 PM • WhatsApp Preferred</div>
+        </div>
+        <div class="address-block">
+          <div class="contact-label">📍 Delivery Areas</div>
+          <div class="address-text">
+            <strong>Banashankari</strong> (1st, 2nd, 3rd Stage)<br>
+            <strong>ISRO Layout</strong> • Vijayanagar<br>
+            <strong>8th Mile Peenya</strong> • Dasarahalli<br>
+            <span style="color:rgba(240,204,114,.8);">✉️ support@A2GirCowCurd.in</span>
+          </div>
+        </div>
+        <div class="web-block">
+          <div class="contact-label">🌐 Online</div>
+          <a href="https://a2gircurd.in" class="web-link" target="_blank">a2gircurd.in</a>
+          <div class="social-tag">📸 Instagram:<br><span class="social-handle">@A2GirCurd</span></div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- LEGAL BAR -->
+    <div class="p-legal-bar">
+      <div>© 2026 SHYAM A2Gir Cow's Milk • Traditional Desi Gir Cow Dairy, Bengaluru • Pure Vedic A2 Milk</div>
+      <div>Helpline: 7892002267 / 9886857845 • <a href="mailto:support@A2GirCowCurd.in">support@A2GirCowCurd.in</a></div>
+    </div>
+
+  </article>
+</body>
+</html>

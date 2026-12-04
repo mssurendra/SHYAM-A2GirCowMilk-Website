@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Background Ambient Glow -->
+    <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C59A45" stop-opacity="0.25" />
+      <stop offset="70%" stop-color="#FAF7F2" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Terracotta Clay Pot Gradients -->
+    <linearGradient id="potBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C27045" />
+      <stop offset="45%" stop-color="#A0522D" />
+      <stop offset="90%" stop-color="#6B3314" />
+    </linearGradient>
+
+    <linearGradient id="potRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8C411E" />
+      <stop offset="50%" stop-color="#C27045" />
+      <stop offset="100%" stop-color="#703214" />
+    </linearGradient>
+
+    <!-- Thick Creamy Curd Gradient -->
+    <linearGradient id="curdSurface" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#FAF7F2" />
+      <stop offset="100%" stop-color="#EDE6D8" />
+    </linearGradient>
+
+    <!-- Wooden Spoon Gradient -->
+    <linearGradient id="woodSpoon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C59A45" />
+      <stop offset="60%" stop-color="#8C5C26" />
+      <stop offset="100%" stop-color="#5E3B14" />
+    </linearGradient>
+
+    <!-- Soft Shadow Filter -->
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#1E3A2F" flood-opacity="0.16" />
+    </filter>
+  </defs>
+
+  <!-- Background Ambience -->
+  <circle cx="300" cy="270" r="230" fill="url(#heroGlow)" />
+
+  <!-- Earthen Matka Platform / Wooden Base Platter -->
+  <ellipse cx="300" cy="430" rx="210" ry="32" fill="#E2D7C7" opacity="0.6" />
+  <ellipse cx="300" cy="425" rx="190" ry="24" fill="#D5C5B1" opacity="0.8" />
+  <ellipse cx="300" cy="422" rx="160" ry="16" fill="#1E3A2F" opacity="0.12" filter="url(#softShadow)" />
+
+  <!-- Clay Pot Group -->
+  <g filter="url(#softShadow)">
+    <!-- Main Earthen Clay Pot (Matka) -->
+    <path d="M190 220 
+             C180 270, 160 340, 200 395 
+             C235 435, 365 435, 400 395 
+             C440 340, 420 270, 410 220 
+             C390 195, 340 190, 300 190 
+             C260 190, 210 195, 190 220 Z" 
+          fill="url(#potBody)" />
+
+    <!-- Pot Texture Lines & Ethnic Traditional Grooves -->
+    <path d="M178 300 C220 330, 380 330, 422 300" stroke="#7A3816" stroke-width="2.5" fill="none" opacity="0.6" />
+    <path d="M182 312 C225 342, 375 342, 418 312" stroke="#D37E52" stroke-width="1.5" fill="none" opacity="0.4" />
+    <path d="M194 360 C235 385, 365 385, 406 360" stroke="#682E12" stroke-width="2" fill="none" opacity="0.5" />
+
+    <!-- Matka Neck & Collar -->
+    <ellipse cx="300" cy="205" rx="105" ry="22" fill="url(#potRim)" />
+    <ellipse cx="300" cy="200" rx="98" ry="18" fill="#753516" />
+
+    <!-- Earthen Jute Rope Wrapped Around Neck -->
+    <path d="M205 204 Q300 216 395 204" stroke="#D8B15F" stroke-width="4.5" fill="none" stroke-linecap="round" />
+    <path d="M207 208 Q300 220 393 208" stroke="#9E782F" stroke-width="3" fill="none" stroke-linecap="round" />
+    <!-- Jute Knot / Tassel -->
+    <path d="M300 214 L294 238 M300 214 L306 238" stroke="#D8B15F" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Pure Velvety Curd Surface (Thick, Glossy, Freshly Set) -->
+    <ellipse cx="300" cy="196" rx="92" ry="15" fill="url(#curdSurface)" />
+    <!-- Rich Cream Top Layer Swirl -->
+    <path d="M230 196 C260 190, 320 202, 365 194 C340 200, 270 200, 230 196 Z" fill="#FFFFFF" opacity="0.9" />
+
+    <!-- Saffron & Pistachio Traditional Garnish Strands on Curd -->
+    <path d="M285 194 Q290 191 296 195" stroke="#E65100" stroke-width="1.8" stroke-linecap="round" fill="none" />
+    <path d="M305 193 Q312 195 316 191" stroke="#E65100" stroke-width="1.8" stroke-linecap="round" fill="none" />
+    <path d="M298 197 Q302 200 306 197" stroke="#43A047" stroke-width="1.8" stroke-linecap="round" fill="none" />
+  </g>
+
+  <!-- Artisanal Wooden Spoon Dipping into Curd -->
+  <g transform="rotate(-28 380 180)" filter="url(#softShadow)">
+    <!-- Spoon Handle -->
+    <path d="M380 40 C382 30, 392 30, 394 40 L390 210 C390 220, 384 220, 384 210 Z" fill="url(#woodSpoon)" />
+    <!-- Spoon Bowl -->
+    <ellipse cx="387" cy="235" rx="20" ry="32" fill="url(#woodSpoon)" />
+    <!-- Spoon Curd Dollop -->
+    <path d="M374 230 C374 215, 400 215, 400 230 C400 245, 374 245, 374 230 Z" fill="#FFFFFF" />
+  </g>
+
+  <!-- Vedic Purity Star / Sunburst Sparkles -->
+  <g transform="translate(130, 110)">
+    <path d="M20 0 L24 14 L38 14 L27 22 L31 36 L20 27 L9 36 L13 22 L2 14 L16 14 Z" fill="#C59A45" opacity="0.75" transform="scale(0.8)" />
+  </g>
+  <g transform="translate(430, 130)">
+    <path d="M20 0 L24 14 L38 14 L27 22 L31 36 L20 27 L9 36 L13 22 L2 14 L16 14 Z" fill="#C59A45" opacity="0.6" transform="scale(0.6)" />
+  </g>
+</svg>
