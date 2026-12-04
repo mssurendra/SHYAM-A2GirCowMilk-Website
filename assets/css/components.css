@@ -1304,10 +1304,41 @@
   border-radius: var(--radius-xl);
   max-width: 520px;
   width: 100%;
+  max-height: calc(100vh - 3rem);
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
   padding: 2.25rem;
   box-shadow: var(--shadow-lg);
   border: 1px solid var(--color-border);
   position: relative;
+}
+
+#quickOrderForm {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#quickOrderForm .form-group,
+#quickOrderForm .form-input,
+#quickOrderForm .form-select,
+#quickOrderForm button[type="submit"] {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+#quickOrderForm .form-group {
+  margin-bottom: 1.1rem;
+}
+
+#quickOrderForm button[type="submit"] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
 }
 
 .order-modal-close {

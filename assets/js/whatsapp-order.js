@@ -81,21 +81,16 @@ function initWhatsAppWidget() {
 // Pack size options per product
 const PRODUCT_SIZES = {
   'A2 Gir Cow Milk': [
-    { value: '1/2 Litre Milk',  label: '1/2 Litre' },
-    { value: '1 Litre Milk',    label: '1 Litre' },
-    { value: '2 Litre Milk',    label: '2 Litre' }
+    { value: '1/2 Litre Milk', label: '1/2 Litre' },
+    { value: '1 Litre Milk', label: '1 Litre' }
   ],
   'Fresh Traditional A2 Gir Cow Curd (Clay Matka)': [
-    { value: '250ml Matka Curd',  label: '250 ml Matka' },
-    { value: '500ml Matka Curd',  label: '500 ml Matka' },
+    { value: '1/2 Litre Matka Curd', label: '1/2 Litre Matka' },
     { value: '1 Litre Matka Curd', label: '1 Litre Matka' }
   ],
   'Pure A2 Gir Cow Ghee': [
-    { value: '500ml Ghee Jar',  label: '500 ml Jar' },
-    { value: '1 Litre Ghee Jar', label: '1 Litre Jar' },
-    { value: '2 Litre Ghee Jar', label: '2 Litre Jar' },
-    { value: '3 Litre Ghee Jar', label: '3 Litre Jar' },
-    { value: '5 Litre Ghee Jar', label: '5 Litre Jar' }
+    { value: '1/2 Litre Ghee Jar', label: '1/2 Litre Jar' },
+    { value: '1 Litre Ghee Jar', label: '1 Litre Jar' }
   ]
 };
 

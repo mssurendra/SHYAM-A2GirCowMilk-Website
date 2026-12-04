@@ -163,6 +163,34 @@
   }
 }
 
+/* --- Quick Order Modal: Mobile Fit --- */
+@media screen and (max-width: 600px) {
+  .order-modal {
+    align-items: flex-start;
+    padding: 0.75rem;
+    overflow-y: auto;
+  }
+
+  .order-modal-dialog {
+    width: 100%;
+    max-width: 100%;
+    max-height: calc(100vh - 1.5rem);
+    padding: 1.5rem 1.15rem;
+    margin: auto 0;
+  }
+
+  #quickOrderForm .form-input,
+  #quickOrderForm .form-select {
+    min-width: 0;
+    font-size: 16px;
+  }
+
+  #quickOrderForm button[type="submit"] {
+    white-space: normal;
+    min-height: 48px;
+  }
+}
+
 /* --- Accessibility: Reduced Motion Support --- */
 @media (prefers-reduced-motion: reduce) {
   *,
