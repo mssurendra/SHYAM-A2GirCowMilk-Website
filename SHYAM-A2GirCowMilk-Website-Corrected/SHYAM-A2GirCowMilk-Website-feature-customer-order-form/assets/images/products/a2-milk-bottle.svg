@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="108 38 184 292" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.8" />
+      <stop offset="30%" stop-color="#E8F1EC" stop-opacity="0.4" />
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#C2D8CD" stop-opacity="0.7" />
+    </linearGradient>
+    <linearGradient id="milkFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#FAF7F2" />
+      <stop offset="100%" stop-color="#EDE6D8" />
+    </linearGradient>
+    <linearGradient id="goldCap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4BC6C" />
+      <stop offset="50%" stop-color="#C59A45" />
+      <stop offset="100%" stop-color="#8C6A21" />
+    </linearGradient>
+    <filter id="milkShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1E3A2F" flood-opacity="0.14" />
+    </filter>
+  </defs>
+
+  <!-- Shadow Base -->
+  <ellipse cx="200" cy="315" rx="90" ry="14" fill="#1E3A2F" opacity="0.1" />
+
+  <!-- Glass Bottle Container -->
+  <g filter="url(#milkShadow)">
+    <!-- Milk Fluid Fill -->
+    <path d="M152 145 
+             L152 280 
+             C152 300, 248 300, 248 280 
+             L248 145 
+             C240 145, 160 145, 152 145 Z" 
+          fill="url(#milkFill)" />
+
+    <!-- Pure Cream Top Line in Bottle -->
+    <ellipse cx="200" cy="145" rx="48" ry="8" fill="#FFFDEB" />
+
+    <!-- Glass Outer Bottle Silhouette -->
+    <path d="M180 60 
+             L180 90 
+             C165 110, 150 125, 150 155 
+             L150 285 
+             C150 308, 250 308, 250 285 
+             L250 155 
+             C250 125, 235 110, 220 90 
+             L220 60 Z" 
+          fill="url(#glassGrad)" 
+          stroke="#C5D8CE" 
+          stroke-width="2" />
+
+    <!-- Glass Reflection Highlights -->
+    <path d="M158 160 L158 280" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.7" />
+    <path d="M164 165 L164 270" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.4" />
+
+    <!-- Traditional Heritage Label on Bottle -->
+    <rect x="165" y="180" width="70" height="75" rx="6" fill="#FAF7F2" stroke="#C59A45" stroke-width="1.2" />
+    <circle cx="200" cy="202" r="14" fill="#1E3A2F" />
+    <text x="200" y="206" font-family="'Cinzel', serif" font-size="9" font-weight="700" fill="#E4BC6C" text-anchor="middle">A2</text>
+    <text x="200" y="226" font-family="'Cinzel', serif" font-size="7" font-weight="700" fill="#1E3A2F" text-anchor="middle">GIR MILK</text>
+    <text x="200" y="238" font-family="'Plus Jakarta Sans', sans-serif" font-size="5.5" font-weight="600" fill="#A0522D" text-anchor="middle">FARM FRESH</text>
+
+    <!-- Golden Cap & Seal -->
+    <rect x="176" y="52" width="48" height="14" rx="4" fill="url(#goldCap)" stroke="#785514" stroke-width="1" />
+    <line x1="178" y1="58" x2="222" y2="58" stroke="#FFFFFF" stroke-width="1" opacity="0.6" />
+    <!-- Jute String Seal under cap -->
+    <path d="M178 68 Q200 73 222 68" stroke="#D8B15F" stroke-width="2" />
+  </g>
+</svg>

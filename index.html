@@ -747,16 +747,52 @@
           </select>
         </div>
 
-<div class="form-group">
-    <label for="orderQuantity" class="form-label">
-        Quantity / Pack Size
-    </label>
+<!-- Quantity / Pack Size -->
+        <div class="form-group">
+          <label for="orderQuantity" class="form-label">Quantity / Pack Size</label>
+          <select id="orderQuantity" class="form-select" required>
+            <option value="">Select pack size...</option>
+          </select>
+        </div>
 
-    <select id="orderQuantity" class="form-select" required>
-        <option value="">Select pack size...</option>
-        <option value="1/2 Litre">1/2 Litre</option>
-        <option value="1 Litre">1 Litre</option>
-    </select>
+        <div class="form-group">
+          <label for="orderCustomerName" class="form-label">Your Name</label>
+          <input type="text" id="orderCustomerName" class="form-input" placeholder="Your Name" required>
+        </div>
+
+                 <!-- Mobile Number -->
+<div class="form-group">
+    <label for="orderMobile" class="form-label">Mobile Number</label>
+    <input type="tel"
+           id="orderMobile"
+           class="form-input"
+           placeholder="Enter 10-digit mobile number"
+           pattern="[6-9][0-9]{9}"
+           maxlength="10"
+           required>
+</div>
+
+<!-- Preferred Delivery Date -->
+<div class="form-group">
+    <label for="orderDeliveryDate" class="form-label">
+        Preferred Delivery Date
+    </label>
+    <input type="date"
+           id="orderDeliveryDate"
+           class="form-input"
+           required>
+</div>
+
+<!-- Delivery Location -->
+<div class="form-group">
+    <label for="orderLocality" class="form-label">
+        Location / City
+    </label>
+    <input type="text"
+           id="orderLocality"
+           class="form-input"
+           placeholder="e.g. Vijayanagar / 8th Mile Peenya / Dasarahalli / ISRO Layout"
+           required>
 </div>
 
           Submit &amp; Open WhatsApp
@@ -764,10 +800,11 @@
       </form>
     </div>
   </div>
-
+<div class="form-group">
   <!-- Scripts -->
   <script src="assets/js/app.js" defer></script>
   <script src="assets/js/whatsapp-order.js" defer></script>
   <script src="assets/js/chatbot.js" defer></script>
 </body>
 </html>
+

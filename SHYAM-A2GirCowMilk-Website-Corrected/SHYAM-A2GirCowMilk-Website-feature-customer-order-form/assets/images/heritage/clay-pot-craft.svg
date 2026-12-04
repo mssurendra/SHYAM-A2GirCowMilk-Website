@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="potterClay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C27045" />
+      <stop offset="50%" stop-color="#8C411E" />
+      <stop offset="100%" stop-color="#55240E" />
+    </linearGradient>
+    <linearGradient id="wheelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9E9E9E" />
+      <stop offset="50%" stop-color="#616161" />
+      <stop offset="100%" stop-color="#212121" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Warm Workshop Canvas -->
+  <rect width="500" height="350" fill="#FAF7F2" rx="16" />
+  <circle cx="250" cy="180" r="160" fill="#F4EAE1" />
+
+  <!-- Potter's Spinning Wheel (*Chaak*) -->
+  <ellipse cx="250" cy="270" rx="150" ry="30" fill="url(#wheelGrad)" stroke="#424242" stroke-width="2" />
+  <ellipse cx="250" cy="265" rx="135" ry="24" fill="#757575" />
+  <circle cx="250" cy="265" r="14" fill="#424242" />
+
+  <!-- Pottery Clay Shape Rising on Wheel -->
+  <!-- Pot Base -->
+  <path d="M200 250 
+           C185 200, 160 140, 205 110 
+           C225 95, 275 95, 295 110 
+           C340 140, 315 200, 300 250 Z" 
+        fill="url(#potterClay)" />
+
+  <!-- Clay Pot Ribs / Grooves being shaped -->
+  <ellipse cx="250" cy="115" rx="42" ry="10" fill="#D37E52" stroke="#682E12" stroke-width="1.5" />
+  <ellipse cx="250" cy="110" rx="36" ry="8" fill="#55240E" />
+
+  <!-- Artisanal Potter's Hands Shaping the Wet Terracotta -->
+  <!-- Left Hand -->
+  <path d="M120 180 C150 170, 185 160, 210 175 C205 185, 180 195, 140 205 Z" fill="#D78A58" stroke="#8C4A21" stroke-width="1.5" />
+  <!-- Right Hand -->
+  <path d="M380 180 C350 170, 315 160, 290 175 C295 185, 320 195, 360 205 Z" fill="#C97B48" stroke="#8C4A21" stroke-width="1.5" />
+
+  <!-- Natural Earthen Clay Splatters & Swirls -->
+  <circle cx="170" cy="245" r="4" fill="#8C411E" opacity="0.6" />
+  <circle cx="330" cy="248" r="5" fill="#8C411E" opacity="0.6" />
+  <circle cx="210" cy="285" r="3" fill="#8C411E" opacity="0.4" />
+
+  <!-- Finished Finished Miniature Matkas in Background -->
+  <g transform="translate(60, 160) scale(0.55)">
+    <ellipse cx="60" cy="90" rx="35" ry="10" fill="#212121" opacity="0.2" />
+    <path d="M30 40 C20 60, 20 80, 40 90 C60 98, 80 90, 90 75 C100 60, 90 40, 75 40 Z" fill="#A0522D" />
+    <ellipse cx="60" cy="38" rx="20" ry="5" fill="#8C411E" />
+  </g>
+  <g transform="translate(380, 160) scale(0.6)">
+    <ellipse cx="60" cy="90" rx="35" ry="10" fill="#212121" opacity="0.2" />
+    <path d="M30 40 C20 60, 20 80, 40 90 C60 98, 80 90, 90 75 C100 60, 90 40, 75 40 Z" fill="#C27045" />
+    <ellipse cx="60" cy="38" rx="20" ry="5" fill="#8C411E" />
+  </g>
+</svg>

@@ -1,0 +1,359 @@
+/* ==========================================================================
+   SHYAM A2GirMilk - Global Design Tokens & Foundation Stylesheet
+   Theme: Heritage Luxury (Traditional Indian Dairy + Premium Modern Design)
+   ========================================================================== */
+
+/* --- Google Fonts Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+/* --- Root Design Tokens (CSS Variables) --- */
+:root {
+  /* Heritage Color Palette */
+  --color-terracotta: #A0522D;        /* Earthen Clay / Terracotta */
+  --color-terracotta-dark: #7A3D1E;   /* Deep Terracotta for active states */
+  --color-terracotta-light: #C27045;  /* Warm Terracotta highlight */
+  --color-terracotta-tint: #F7EFE9;   /* Soft Terracotta wash */
+  
+  --color-gold: #C59A45;              /* Royal Vedic Gold */
+  --color-gold-light: #E4BC6C;        /* Shimmering Gold */
+  --color-gold-dark: #9A752B;         /* Antique Gold */
+  --color-gold-tint: #FBF6EB;         /* Subtle Gold tint background */
+
+  --color-forest: #1E3A2F;            /* Deep Vedic Forest Green */
+  --color-forest-dark: #12241D;       /* Midnight Forest */
+  --color-forest-light: #2D5444;      /* Herb Green */
+  --color-forest-tint: #EEF4F1;       /* Pale Sage wash */
+
+  --color-cream: #FAF7F2;             /* Warm Raw Milk Cream (Primary Canvas) */
+  --color-cream-dark: #F0ECE3;        /* Secondary background wash */
+  --color-white: #FFFFFF;             /* Pure Curd White */
+  
+  --color-charcoal: #2C3531;         /* Primary Body Copy */
+  --color-muted: #5F6B66;            /* Secondary / Subtitle text */
+  --color-border: #E5DDD3;           /* Refined luxury border */
+  --color-border-light: #F0E9E1;     /* Ultra-soft border */
+
+  --color-whatsapp: #25D366;          /* Official WhatsApp Brand */
+  --color-whatsapp-hover: #20BA5A;
+
+  /* Typography Stacks */
+  --font-heading: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-subheading: 'Marcellus', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Elevation & Shadows */
+  --shadow-sm: 0 2px 8px rgba(30, 58, 47, 0.05);
+  --shadow-md: 0 8px 24px rgba(30, 58, 47, 0.08);
+  --shadow-lg: 0 16px 40px rgba(30, 58, 47, 0.12);
+  --shadow-gold: 0 10px 30px rgba(197, 154, 69, 0.25);
+  --shadow-terracotta: 0 10px 30px rgba(160, 82, 45, 0.2);
+
+  /* Border Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout Containers */
+  --container-width: 1240px;
+  --container-narrow: 920px;
+  --container-wide: 1400px;
+}
+
+/* --- Base Resets & Box Sizing --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-charcoal);
+  background-color: var(--color-cream);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img, svg, picture, video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+button, input, textarea, select {
+  font: inherit;
+  color: inherit;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* --- Typography Hierarchy --- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-forest);
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 4.5vw + 0.8rem, 4rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: clamp(1.85rem, 3vw + 0.6rem, 2.75rem);
+  line-height: 1.2;
+}
+
+h3 {
+  font-size: clamp(1.35rem, 2vw + 0.4rem, 1.85rem);
+  line-height: 1.3;
+}
+
+h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+p {
+  margin-bottom: 1.25rem;
+  color: var(--color-charcoal);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+.text-lead {
+  font-size: clamp(1.05rem, 1.2vw + 0.5rem, 1.25rem);
+  line-height: 1.75;
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
+.text-eyebrow {
+  font-family: var(--font-subheading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-terracotta);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.text-eyebrow::before,
+.text-eyebrow::after {
+  content: "";
+  display: inline-block;
+  width: 20px;
+  height: 1.5px;
+  background-color: var(--color-gold);
+}
+
+.text-gold {
+  color: var(--color-gold);
+}
+
+.text-terracotta {
+  color: var(--color-terracotta);
+}
+
+.text-forest {
+  color: var(--color-forest);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* --- Layout Containers & Grid --- */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.container-narrow {
+  max-width: var(--container-narrow);
+}
+
+.container-wide {
+  max-width: var(--container-wide);
+}
+
+.section {
+  padding-top: clamp(4.5rem, 8vw, 7.5rem);
+  padding-bottom: clamp(4.5rem, 8vw, 7.5rem);
+  position: relative;
+}
+
+.section-sm {
+  padding-top: clamp(3rem, 5vw, 4.5rem);
+  padding-bottom: clamp(3rem, 5vw, 4.5rem);
+}
+
+.section-dark {
+  background-color: var(--color-forest);
+  color: var(--color-cream);
+}
+
+.section-dark h1,
+.section-dark h2,
+.section-dark h3,
+.section-dark h4 {
+  color: var(--color-cream);
+}
+
+.section-dark p {
+  color: rgba(250, 247, 242, 0.85);
+}
+
+.section-dark .text-eyebrow {
+  color: var(--color-gold-light);
+}
+
+.section-tint {
+  background-color: var(--color-terracotta-tint);
+}
+
+.section-cream-dark {
+  background-color: var(--color-cream-dark);
+}
+
+/* --- Section Headers --- */
+.section-header {
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.section-header.text-center {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-title {
+  margin-bottom: 1rem;
+}
+
+.section-desc {
+  font-size: 1.1rem;
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+/* --- Decorative Heritage Elements --- */
+.vedic-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.vedic-divider::before,
+.vedic-divider::after {
+  content: "";
+  height: 1px;
+  width: 60px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+.vedic-divider svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--color-gold);
+}
+
+/* --- Utility Classes --- */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gap-sm { gap: 0.75rem; }
+.gap-md { gap: 1.5rem; }
+.gap-lg { gap: 2.5rem; }
+
+/* Focus Visible for Accessibility */
+:focus-visible {
+  outline: 2.5px solid var(--color-gold);
+  outline-offset: 3px;
+}

@@ -81,21 +81,16 @@ function initWhatsAppWidget() {
 // Pack size options per product
 const PRODUCT_SIZES = {
   'A2 Gir Cow Milk': [
-    { value: '1/2 Litre Milk',  label: '1/2 Litre' },
-    { value: '1 Litre Milk',    label: '1 Litre' },
-    { value: '2 Litre Milk',    label: '2 Litre' }
+    { value: '1/2 Litre Milk', label: '1/2 Litre' },
+    { value: '1 Litre Milk', label: '1 Litre' }
   ],
   'Fresh Traditional A2 Gir Cow Curd (Clay Matka)': [
-    { value: '250ml Matka Curd',  label: '250 ml Matka' },
-    { value: '500ml Matka Curd',  label: '500 ml Matka' },
+    { value: '1/2 Litre Matka Curd', label: '1/2 Litre Matka' },
     { value: '1 Litre Matka Curd', label: '1 Litre Matka' }
   ],
   'Pure A2 Gir Cow Ghee': [
-    { value: '500ml Ghee Jar',  label: '500 ml Jar' },
-    { value: '1 Litre Ghee Jar', label: '1 Litre Jar' },
-    { value: '2 Litre Ghee Jar', label: '2 Litre Jar' },
-    { value: '3 Litre Ghee Jar', label: '3 Litre Jar' },
-    { value: '5 Litre Ghee Jar', label: '5 Litre Jar' }
+    { value: '1/2 Litre Ghee Jar', label: '1/2 Litre Jar' },
+    { value: '1 Litre Ghee Jar', label: '1 Litre Jar' }
   ]
 };
 
@@ -172,14 +167,30 @@ function initOrderModal() {
   if (orderForm) {
     orderForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const product = document.querySelector('#orderProductSelect')?.value || 'A2 Gir Cow Milk';
-      const quantity = document.querySelector('#orderQuantity')?.value || '1 Litre Milk';
-      const name = document.querySelector('#orderCustomerName')?.value || 'Customer';
-      const locality = document.querySelector('#orderLocality')?.value || 'ISRO Layout / Vijaynagar / Peenya';
+      
+const product = document.querySelector('#orderProductSelect').value || 'A2 Gir Cow Milk';
+const quantity = document.querySelector('#orderQuantity').value || 'Not selected';
+const name = document.querySelector('#orderCustomerName').value.trim();
+const mobile = document.querySelector('#orderMobile').value.trim();
+const deliveryDate = document.querySelector('#orderDeliveryDate').value;
+const locality = document.querySelector('#orderLocality').value.trim();
 
-      const message = `Namaste ${A2_CONFIG.BRAND_NAME}!%0A%0A*New Order Request:*%0A• *Product:* ${product}%0A• *Quantity/Size:* ${quantity}%0A• *Customer Name:* ${name}%0A• *Locality/City:* ${locality}%0A%0APlease confirm batch availability and details.`;
+const message = `Namaste ${A2_CONFIG.BRAND_NAME}!
 
-      window.open(getWhatsAppUrl(decodeURIComponent(message)), '_blank');
+*NEW ORDER REQUEST*
+
+*Customer Name:* ${name}
+*Mobile Number:* ${mobile}
+*Product:* ${product}
+*Quantity/Size:* ${quantity}
+*Preferred Delivery Date:* ${deliveryDate}
+*Delivery Location:* ${locality}
+
+Please confirm product availability and order details.
+
+Thank you!`;
+
+     window.open(getWhatsAppUrl(message), '_blank');
       closeModal();
     });
   }
