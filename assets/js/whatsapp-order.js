@@ -5,8 +5,8 @@
 
 // Configuration: Active WhatsApp phone number for order routing
 const A2_CONFIG = {
-  WHATSAPP_NUMBER: '917892002267',
-  WHATSAPP_NUMBER_ALT: '917892002267',
+  WHATSAPP_NUMBER: '919886857845',
+  WHATSAPP_NUMBER_ALT: '919886857845',
   BRAND_NAME: 'SHYAM A2GirMilk'
 };
 
