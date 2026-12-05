@@ -174,6 +174,17 @@ const name = document.querySelector('#orderCustomerName').value.trim();
 const mobile = document.querySelector('#orderMobile').value.trim();
 const deliveryDate = document.querySelector('#orderDeliveryDate').value;
 const locality = document.querySelector('#orderLocality').value.trim();
+      
+    
+// Validate customer name
+const validName = /^[\p{L}][\p{L}\s.'-]{1,49}$/u;
+
+if (!validName.test(name)) {
+    alert("Please enter a valid customer name.");
+    document.querySelector('#orderCustomerName').focus();
+    return;
+}
+
 
 const message = `Namaste ${A2_CONFIG.BRAND_NAME}!
 
