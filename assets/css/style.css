@@ -357,3 +357,26 @@ p:last-child {
   outline: 2.5px solid var(--color-gold);
   outline-offset: 3px;
 }
+.order-submit-btn {
+    display: flex !important;
+    width: 100% !important;
+    min-height: 56px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 20px;
+    background: #20c96b !important;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+    visibility: visible;
+    opacity: 1;
+}
+
+.order-submit-btn:hover {
+    background: #17ad59 !important;
+}
