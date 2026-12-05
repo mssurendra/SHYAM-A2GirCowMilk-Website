@@ -757,7 +757,23 @@
 
         <div class="form-group">
           <label for="orderCustomerName" class="form-label">Your Name</label>
-          <input type="text" id="orderCustomerName" class="form-input" placeholder="Your Name" required>
+          
+<div class="form-group">
+    <label for="orderCustomerName" class="form-label">
+        Your Name
+    </label>
+    <input
+        type="text"
+        id="orderCustomerName"
+        class="form-input"
+        placeholder="Enter your full name"
+        minlength="2"
+        maxlength="50"
+        pattern="[\p{L}][\p{L}\s.'-]{1,49}"
+        title="Please enter a valid name using letters."
+        required>
+</div>
+
         </div>
 
                  <!-- Mobile Number -->
