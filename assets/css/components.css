@@ -512,6 +512,14 @@
   padding: 2.5rem;
   position: relative;
 }
+.matka-story-image img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
 
 .matka-story-content {
   padding: clamp(2rem, 4vw, 3.5rem);
