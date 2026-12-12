@@ -357,3 +357,15 @@ p:last-child {
   outline: 2.5px solid var(--color-gold);
   outline-offset: 3px;
 }
+
+/* SHYAM A2 GIR DAIRY - Milk Pouch Image Enhancement */
+
+.product-image-wrap img {
+    width: 100% !important;
+    max-width: 380px !important;
+    height: 390px !important;
+    object-fit: contain !important;
+    display: block;
+    margin: auto;
+}
+
