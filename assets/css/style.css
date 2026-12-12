@@ -380,3 +380,11 @@ p:last-child {
 .order-submit-btn:hover {
     background: #17ad59 !important;
 }
+
+.aol-highlight {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 700;
+    color: #A46A35;
+    letter-spacing: 0.5px;
+}
